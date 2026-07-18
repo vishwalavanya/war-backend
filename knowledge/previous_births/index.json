@@ -1,0 +1,45 @@
+{
+  "id": "previous_births_index",
+  "file_type": "index",
+  "items": [
+    "previous_births/abhimanyu_moon_line.json",
+    "previous_births/arjuna_nara.json",
+    "previous_births/ashvatthama_rudra_association.json",
+    "previous_births/barbarika_later_births.json",
+    "previous_births/bhima_vayu_line.json",
+    "previous_births/bhishma_vasu.json",
+    "previous_births/dantavakra_jaya_vijaya.json",
+    "previous_births/dhrishtadyumna_fire_birth.json",
+    "previous_births/draupadi_fire_birth.json",
+    "previous_births/ekalavya_rebirth_motifs.json",
+    "previous_births/hanuman_vayu_line.json",
+    "previous_births/iravan_regional_memory.json",
+    "previous_births/karna_sahasrakavacha.json",
+    "previous_births/kauravas_kali_tradition.json",
+    "previous_births/kripa_immortal_survivor.json",
+    "previous_births/krishna_narayana.json",
+    "previous_births/pandavas_divine_fathers.json",
+    "previous_births/parikshit_survival_karma.json",
+    "previous_births/satyaki_yadava_line.json",
+    "previous_births/shakuni_grievance_traditions.json",
+    "previous_births/shikhandi_amba.json",
+    "previous_births/shishupala_jaya_vijaya.json",
+    "previous_births/vidura_dharma_birth.json"
+  ],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. Preserve labels for public-domain summaries, traditional retellings, Purana-linked materials, and regional traditions.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      }
+    ]
+  }
+}

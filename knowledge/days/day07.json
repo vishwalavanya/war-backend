@@ -1,0 +1,1894 @@
+{
+  "id": "day_07",
+  "file_type": "war_day",
+  "day_number": 7,
+  "title": "Day 7 - Allied Kings and Expanding Bloodshed",
+  "completion_status": "expanded_rag_foundation_needs_verse_level_enrichment",
+  "overview": {
+    "summary": "On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers.",
+    "result": "The war's regional scale becomes unmistakable.",
+    "strategic_meaning": "Day 7 belongs to the bhishma command phase and should be read as part of the war's cumulative escalation.",
+    "source_caution": "Exact adhyaya and verse references must be added from a verified Critical Edition or trusted Sanskrit edition before using this as a citation-grade scholarly file."
+  },
+  "battlefield_atmosphere": {
+    "description": "The field is crowded with banners of many kingdoms. Every fallen warrior pulls a regional lineage into grief.",
+    "sensory_details": [
+      "Dust raised by chariots, horses, elephants, and infantry.",
+      "Conches, drums, bowstrings, shouted names, and commanders' signals.",
+      "Broken standards, wounded animals, shattered chariots, and exhausted warriors.",
+      "The emotional pressure of kinship, vows, and public reputation."
+    ],
+    "emotional_climate": "The field is crowded with banners of many kingdoms. Every fallen warrior pulls a regional lineage into grief."
+  },
+  "sunrise_events": [
+    {
+      "id": "day07_event_001",
+      "title": "Bhishma deploys allied kings to maintain pressure across the field.",
+      "stage": "sunrise",
+      "summary": "Bhishma deploys allied kings to maintain pressure across the field.",
+      "detailed_explanation": "Bhishma deploys allied kings to maintain pressure across the field. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_002",
+      "title": "Duryodhana depends on regional allies to match Pandava elite warriors.",
+      "stage": "sunrise",
+      "summary": "Duryodhana depends on regional allies to match Pandava elite warriors.",
+      "detailed_explanation": "Duryodhana depends on regional allies to match Pandava elite warriors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "army_formations": {
+    "kaurava": {
+      "commander": "bhishma",
+      "description": "Broad multi-kingdom arrays under Bhishma and Dhrishtadyumna.",
+      "source_status": "Formation labels require verse-level validation."
+    },
+    "pandava": {
+      "commander": "dhrishtadyumna",
+      "description": "Pandava counter-formation organized around protecting Yudhishthira, enabling Arjuna and Bhima, and answering the day's main Kaurava threat.",
+      "source_status": "Formation labels require verse-level validation."
+    }
+  },
+  "major_commanders": {
+    "kaurava": [
+      "bhishma",
+      "duryodhana",
+      "kripa",
+      "ashvatthama",
+      "karna",
+      "shalya"
+    ],
+    "pandava": [
+      "dhrishtadyumna",
+      "yudhishthira",
+      "arjuna",
+      "bhima",
+      "satyaki",
+      "krishna_noncombatant"
+    ]
+  },
+  "important_warriors": {
+    "kaurava_side": [
+      "bhishma",
+      "drona",
+      "karna",
+      "kripa",
+      "ashvatthama",
+      "shalya",
+      "duryodhana",
+      "jayadratha",
+      "shakuni"
+    ],
+    "pandava_side": [
+      "krishna",
+      "arjuna",
+      "bhima",
+      "yudhishthira",
+      "nakula",
+      "sahadeva",
+      "dhrishtadyumna",
+      "satyaki",
+      "abhimanyu",
+      "shikhandi",
+      "ghatotkacha"
+    ]
+  },
+  "every_important_duel": [
+    {
+      "id": "day07_duel_001",
+      "title": "Combat focus 1",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Bhishma deploys allied kings to maintain pressure across the field.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day07_duel_002",
+      "title": "Combat focus 2",
+      "warriors_or_groups": [
+        "arjuna",
+        "abhimanyu"
+      ],
+      "description": "Duryodhana depends on regional allies to match Pandava elite warriors.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day07_duel_003",
+      "title": "Combat focus 3",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Drupada and Virata fight as elder royal allies of the Pandavas.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day07_duel_004",
+      "title": "Combat focus 4",
+      "warriors_or_groups": [
+        "yudhishthira",
+        "drona"
+      ],
+      "description": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakula and Sahadeva.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day07_duel_005",
+      "title": "Combat focus 5",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Jayadratha and Sindhu forces continue their role within the Kaurava coalition.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day07_duel_006",
+      "title": "Combat focus 6",
+      "warriors_or_groups": [
+        "satyaki",
+        "shalya"
+      ],
+      "description": "Arjuna and Satyaki answer attacks in fast-moving chariot sectors.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day07_duel_007",
+      "title": "Combat focus 7",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Bhima punishes dense formations when they close around him.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day07_duel_008",
+      "title": "Combat focus 8",
+      "warriors_or_groups": [
+        "bhishma",
+        "ashvatthama"
+      ],
+      "description": "Drona's skill keeps the Kaurava army from losing shape.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    }
+  ],
+  "every_conversation": [
+    {
+      "id": "day07_conversation_001",
+      "participants": [
+        "duryodhana",
+        "bhishma"
+      ],
+      "title": "Duryodhana presses his commander",
+      "summary": "Duryodhana's recurring wartime pattern is to measure the commander's performance against his desire for Pandava destruction. On Day 7, this should be retrieved as political pressure on bhishma."
+    },
+    {
+      "id": "day07_conversation_002",
+      "participants": [
+        "krishna",
+        "arjuna"
+      ],
+      "title": "Krishna interprets the battlefield for Arjuna",
+      "summary": "Krishna's guidance remains active beyond the Gita. On Day 7, his role should be understood as strategic, moral, and psychological guidance."
+    },
+    {
+      "id": "day07_conversation_003",
+      "participants": [
+        "pandava_commanders"
+      ],
+      "title": "Pandava commanders respond to the day's crisis",
+      "summary": "The Pandavas repeatedly consult, reposition, and respond to pressure. Day 7's crisis is: The war's regional scale becomes unmistakable."
+    }
+  ],
+  "every_strategy": [
+    {
+      "id": "day07_strategy_001",
+      "side": "kaurava",
+      "title": "bhishma command objective",
+      "explanation": "The Kaurava strategy on Day 7 centers on using bhishma's strengths to break Pandava cohesion. On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers."
+    },
+    {
+      "id": "day07_strategy_002",
+      "side": "pandava",
+      "title": "Preserve Yudhishthira and exploit elite warriors",
+      "explanation": "The Pandavas must keep their king safe while allowing Arjuna, Bhima, Satyaki, Dhrishtadyumna, Abhimanyu, or Ghatotkacha to answer local crises."
+    },
+    {
+      "id": "day07_strategy_003",
+      "side": "krishna",
+      "title": "Maintain dharmic direction under pressure",
+      "explanation": "Krishna's strategy is never merely tactical; he preserves the conditions under which the Pandavas can act without losing sight of dharma."
+    }
+  ],
+  "important_decisions": [
+    {
+      "id": "day07_decision_001",
+      "decision": "Bhishma deploys allied kings to maintain pressure across the field.",
+      "consequence": "Bhishma deploys allied kings to maintain pressure across the field. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day07_decision_002",
+      "decision": "Duryodhana depends on regional allies to match Pandava elite warriors.",
+      "consequence": "Duryodhana depends on regional allies to match Pandava elite warriors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day07_decision_003",
+      "decision": "Drupada and Virata fight as elder royal allies of the Pandavas.",
+      "consequence": "Drupada and Virata fight as elder royal allies of the Pandavas. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day07_decision_004",
+      "decision": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakul...",
+      "consequence": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakula and Sahadeva. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day07_decision_005",
+      "decision": "Jayadratha and Sindhu forces continue their role within the Kaurava coa...",
+      "consequence": "Jayadratha and Sindhu forces continue their role within the Kaurava coalition. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    }
+  ],
+  "weapons_used": [
+    {
+      "id": "gandiva",
+      "user": "arjuna",
+      "note": "Arjuna's primary bow."
+    },
+    {
+      "id": "gada",
+      "user": "bhima",
+      "note": "Bhima's signature mace tradition and close-combat identity."
+    },
+    {
+      "id": "ordinary_bows",
+      "user": "many warriors",
+      "note": "Primary weapon system of chariot warfare."
+    },
+    {
+      "id": "spears_swords_lances",
+      "user": "infantry_cavalry_chariot_warriors",
+      "note": "Common conventional weapons."
+    }
+  ],
+  "astras_used": {
+    "summary": "Add exact astra usage only after verse-level validation. Do not invent divine-weapon use from generic battle language.",
+    "retrieval_note": "Many warriors possess astras, but possession is not the same as use."
+  },
+  "casualties": {
+    "overview": "Day 7 produces heavy casualties. Many warriors of allied kingdoms; exact named lists differ by source.",
+    "named_deaths_or_removals": [
+      "Many warriors of allied kingdoms; exact named lists differ by source."
+    ],
+    "source_status": "Named casualty timing must be checked against the chosen textual baseline."
+  },
+  "deaths": [
+    {
+      "id": "day07_death_001",
+      "description": "Many warriors of allied kingdoms; exact named lists differ by source.",
+      "source_status": "Expanded day-level casualty note; verify exact text before citation."
+    }
+  ],
+  "heroes": [
+    {
+      "id": "krishna",
+      "reason": "Important to Day 7's Pandava survival or moral direction."
+    },
+    {
+      "id": "arjuna",
+      "reason": "Important to Day 7's Pandava survival or moral direction."
+    },
+    {
+      "id": "bhima",
+      "reason": "Important to Day 7's Pandava survival or moral direction."
+    },
+    {
+      "id": "yudhishthira",
+      "reason": "Important to Day 7's Pandava survival or moral direction."
+    },
+    {
+      "id": "dhrishtadyumna",
+      "reason": "Important to Day 7's Pandava survival or moral direction."
+    }
+  ],
+  "villains": [
+    {
+      "id": "duryodhana",
+      "reason": "Important to Day 7's pressure, injustice, or tragic momentum."
+    },
+    {
+      "id": "adharma",
+      "reason": "Important to Day 7's pressure, injustice, or tragic momentum."
+    }
+  ],
+  "turning_points": [
+    {
+      "id": "day07_turning_point_001",
+      "event": "The war's regional scale becomes unmistakable.",
+      "significance": "This is the retrieval center for the day."
+    }
+  ],
+  "moral_lessons": [
+    {
+      "id": "day07_lesson_001",
+      "lesson": "Dharma must be protected under changing conditions.",
+      "explanation": "Day 7 shows that dharma is tested not once but repeatedly as tactics, vows, grief, and survival pressure change."
+    },
+    {
+      "id": "day07_lesson_002",
+      "lesson": "Victory gained through compromised means leaves residue.",
+      "explanation": "The war increasingly shows that even necessary action can carry moral cost."
+    }
+  ],
+  "interesting_observations": [
+    {
+      "id": "day07_observation_001",
+      "observation": "For Day 7, battlefield atmosphere should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_002",
+      "observation": "For Day 7, formation logic should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_003",
+      "observation": "For Day 7, commander intention should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_004",
+      "observation": "For Day 7, Pandava response should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_005",
+      "observation": "For Day 7, Kaurava pressure should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_006",
+      "observation": "For Day 7, Krishna's strategic presence should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_007",
+      "observation": "For Day 7, Arjuna's role should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_008",
+      "observation": "For Day 7, Bhima's role should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_009",
+      "observation": "For Day 7, Yudhishthira's risk should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_010",
+      "observation": "For Day 7, Dhrishtadyumna's command should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_011",
+      "observation": "For Day 7, Drona's influence should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_012",
+      "observation": "For Day 7, Bhishma phase memory should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_013",
+      "observation": "For Day 7, Karna phase memory should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_014",
+      "observation": "For Day 7, moral ambiguity should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_015",
+      "observation": "For Day 7, dharma-yuddha rules should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_016",
+      "observation": "For Day 7, casualty pattern should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_017",
+      "observation": "For Day 7, ordinary soldiers should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_018",
+      "observation": "For Day 7, chariot warfare should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_019",
+      "observation": "For Day 7, elephant warfare should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day07_observation_020",
+      "observation": "For Day 7, cavalry movement should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    }
+  ],
+  "lesser_known_incidents": [
+    {
+      "id": "day07_lesser_001",
+      "title": "Bhishma deploys allied kings to maintain pressure across the field.",
+      "summary": "Bhishma deploys allied kings to maintain pressure across the field. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day07_lesser_002",
+      "title": "Duryodhana depends on regional allies to match Pandava elite warriors.",
+      "summary": "Duryodhana depends on regional allies to match Pandava elite warriors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day07_lesser_003",
+      "title": "Drupada and Virata fight as elder royal allies of the Pandavas.",
+      "summary": "Drupada and Virata fight as elder royal allies of the Pandavas. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day07_lesser_004",
+      "title": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakul...",
+      "summary": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakula and Sahadeva. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day07_lesser_005",
+      "title": "Jayadratha and Sindhu forces continue their role within the Kaurava coa...",
+      "summary": "Jayadratha and Sindhu forces continue their role within the Kaurava coalition. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day07_lesser_006",
+      "title": "Arjuna and Satyaki answer attacks in fast-moving chariot sectors.",
+      "summary": "Arjuna and Satyaki answer attacks in fast-moving chariot sectors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    }
+  ],
+  "hidden_gems": [
+    {
+      "id": "day07_hidden_005",
+      "title": "Jayadratha and Sindhu forces continue their role within the Kaurava coa...",
+      "summary": "Hidden retrieval angle: Jayadratha and Sindhu forces continue their role within the Kaurava coalition. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day07_hidden_006",
+      "title": "Arjuna and Satyaki answer attacks in fast-moving chariot sectors.",
+      "summary": "Hidden retrieval angle: Arjuna and Satyaki answer attacks in fast-moving chariot sectors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day07_hidden_007",
+      "title": "Bhima punishes dense formations when they close around him.",
+      "summary": "Hidden retrieval angle: Bhima punishes dense formations when they close around him. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day07_hidden_008",
+      "title": "Drona's skill keeps the Kaurava army from losing shape.",
+      "summary": "Hidden retrieval angle: Drona's skill keeps the Kaurava army from losing shape. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day07_hidden_009",
+      "title": "The casualty burden spreads across allied houses.",
+      "summary": "Hidden retrieval angle: The casualty burden spreads across allied houses. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day07_hidden_010",
+      "title": "No side can yet imagine an honorable exit.",
+      "summary": "Hidden retrieval angle: No side can yet imagine an honorable exit. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    }
+  ],
+  "frequently_asked_questions": [
+    {
+      "id": "day07_faq_001",
+      "question": "What is the main event of this day?",
+      "answer": "On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers."
+    },
+    {
+      "id": "day07_faq_002",
+      "question": "Who commanded the Kaurava army?",
+      "answer": "The Kaurava commander on Day 7 was bhishma."
+    },
+    {
+      "id": "day07_faq_003",
+      "question": "Was the day decisive?",
+      "answer": "The day is decisive only in relation to its turning point: The war's regional scale becomes unmistakable."
+    },
+    {
+      "id": "day07_faq_004",
+      "question": "What should a chatbot avoid saying?",
+      "answer": "Avoid flattening all traditions into one certainty. Preserve source-status labels and mention when exact Critical Edition verse mapping is still pending."
+    },
+    {
+      "id": "day07_faq_005",
+      "question": "How does Krishna guide this day?",
+      "answer": "Krishna guides through counsel, timing, chariot movement, and moral interpretation rather than ordinary weapon-bearing combat."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "id": "day07_misconception_001",
+      "misconception": "The day can be reduced to one duel.",
+      "correction": "Most war days involve many simultaneous sectors; the famous event is only the retrieval center, not the whole day."
+    },
+    {
+      "id": "day07_misconception_002",
+      "misconception": "All day-by-day summaries are identical.",
+      "correction": "The broad sequence is stable, but named incidents and timing can vary by recension and retelling."
+    },
+    {
+      "id": "day07_misconception_003",
+      "misconception": "Only royal heroes matter.",
+      "correction": "The epic repeatedly evokes mass suffering among ordinary soldiers, animals, and allied houses."
+    },
+    {
+      "id": "day07_misconception_004",
+      "misconception": "Krishna is passive because he does not wield weapons.",
+      "correction": "Krishna's noncombatant role is one of the most active strategic forces in the war."
+    }
+  ],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. When this file uses public-domain summaries, K. M. Ganguli's English translation, traditional retellings, Purana-linked materials, or later regional traditions, the source status is named so retrieval can preserve uncertainty.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      },
+      {
+        "id": "vyasaonline_parva_structure",
+        "title": "VyasaOnline parva structure summaries",
+        "url": "https://www.vyasaonline.com/",
+        "source_role": "Secondary navigation aid for parva and sub-parva structure."
+      }
+    ]
+  },
+  "related_characters": [
+    "krishna",
+    "arjuna",
+    "bhima",
+    "yudhishthira",
+    "dhrishtadyumna",
+    "satyaki",
+    "abhimanyu",
+    "bhishma",
+    "drona",
+    "karna",
+    "shalya",
+    "duryodhana",
+    "ashvatthama"
+  ],
+  "related_weapons": [
+    "gandiva",
+    "gada",
+    "brahmastra",
+    "ordinary_bows"
+  ],
+  "related_kingdoms": [
+    "kuru",
+    "panchala",
+    "matsya",
+    "madra",
+    "dwaraka",
+    "sindhu"
+  ],
+  "chronological_timeline": [
+    {
+      "id": "day07_event_001",
+      "title": "Bhishma deploys allied kings to maintain pressure across the field.",
+      "stage": "sunrise",
+      "summary": "Bhishma deploys allied kings to maintain pressure across the field.",
+      "detailed_explanation": "Bhishma deploys allied kings to maintain pressure across the field. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_002",
+      "title": "Duryodhana depends on regional allies to match Pandava elite warriors.",
+      "stage": "sunrise",
+      "summary": "Duryodhana depends on regional allies to match Pandava elite warriors.",
+      "detailed_explanation": "Duryodhana depends on regional allies to match Pandava elite warriors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_003",
+      "title": "Drupada and Virata fight as elder royal allies of the Pandavas.",
+      "stage": "main_battle",
+      "summary": "Drupada and Virata fight as elder royal allies of the Pandavas.",
+      "detailed_explanation": "Drupada and Virata fight as elder royal allies of the Pandavas. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_004",
+      "title": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakul...",
+      "stage": "main_battle",
+      "summary": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakula and Sahadeva.",
+      "detailed_explanation": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakula and Sahadeva. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_005",
+      "title": "Jayadratha and Sindhu forces continue their role within the Kaurava coa...",
+      "stage": "main_battle",
+      "summary": "Jayadratha and Sindhu forces continue their role within the Kaurava coalition.",
+      "detailed_explanation": "Jayadratha and Sindhu forces continue their role within the Kaurava coalition. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_006",
+      "title": "Arjuna and Satyaki answer attacks in fast-moving chariot sectors.",
+      "stage": "main_battle",
+      "summary": "Arjuna and Satyaki answer attacks in fast-moving chariot sectors.",
+      "detailed_explanation": "Arjuna and Satyaki answer attacks in fast-moving chariot sectors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_007",
+      "title": "Bhima punishes dense formations when they close around him.",
+      "stage": "main_battle",
+      "summary": "Bhima punishes dense formations when they close around him.",
+      "detailed_explanation": "Bhima punishes dense formations when they close around him. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_008",
+      "title": "Drona's skill keeps the Kaurava army from losing shape.",
+      "stage": "afternoon",
+      "summary": "Drona's skill keeps the Kaurava army from losing shape.",
+      "detailed_explanation": "Drona's skill keeps the Kaurava army from losing shape. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_009",
+      "title": "The casualty burden spreads across allied houses.",
+      "stage": "afternoon",
+      "summary": "The casualty burden spreads across allied houses.",
+      "detailed_explanation": "The casualty burden spreads across allied houses. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_010",
+      "title": "No side can yet imagine an honorable exit.",
+      "stage": "sunset",
+      "summary": "No side can yet imagine an honorable exit.",
+      "detailed_explanation": "No side can yet imagine an honorable exit. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "sunrise_to_sunset_full_sequence": [
+    {
+      "id": "day07_event_001",
+      "title": "Bhishma deploys allied kings to maintain pressure across the field.",
+      "stage": "sunrise",
+      "summary": "Bhishma deploys allied kings to maintain pressure across the field.",
+      "detailed_explanation": "Bhishma deploys allied kings to maintain pressure across the field. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_002",
+      "title": "Duryodhana depends on regional allies to match Pandava elite warriors.",
+      "stage": "sunrise",
+      "summary": "Duryodhana depends on regional allies to match Pandava elite warriors.",
+      "detailed_explanation": "Duryodhana depends on regional allies to match Pandava elite warriors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_003",
+      "title": "Drupada and Virata fight as elder royal allies of the Pandavas.",
+      "stage": "main_battle",
+      "summary": "Drupada and Virata fight as elder royal allies of the Pandavas.",
+      "detailed_explanation": "Drupada and Virata fight as elder royal allies of the Pandavas. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_004",
+      "title": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakul...",
+      "stage": "main_battle",
+      "summary": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakula and Sahadeva.",
+      "detailed_explanation": "Shalya remains a dangerous Kaurava-side king despite kinship with Nakula and Sahadeva. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_005",
+      "title": "Jayadratha and Sindhu forces continue their role within the Kaurava coa...",
+      "stage": "main_battle",
+      "summary": "Jayadratha and Sindhu forces continue their role within the Kaurava coalition.",
+      "detailed_explanation": "Jayadratha and Sindhu forces continue their role within the Kaurava coalition. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_006",
+      "title": "Arjuna and Satyaki answer attacks in fast-moving chariot sectors.",
+      "stage": "main_battle",
+      "summary": "Arjuna and Satyaki answer attacks in fast-moving chariot sectors.",
+      "detailed_explanation": "Arjuna and Satyaki answer attacks in fast-moving chariot sectors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_007",
+      "title": "Bhima punishes dense formations when they close around him.",
+      "stage": "main_battle",
+      "summary": "Bhima punishes dense formations when they close around him.",
+      "detailed_explanation": "Bhima punishes dense formations when they close around him. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_008",
+      "title": "Drona's skill keeps the Kaurava army from losing shape.",
+      "stage": "afternoon",
+      "summary": "Drona's skill keeps the Kaurava army from losing shape.",
+      "detailed_explanation": "Drona's skill keeps the Kaurava army from losing shape. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_009",
+      "title": "The casualty burden spreads across allied houses.",
+      "stage": "afternoon",
+      "summary": "The casualty burden spreads across allied houses.",
+      "detailed_explanation": "The casualty burden spreads across allied houses. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day07_event_010",
+      "title": "No side can yet imagine an honorable exit.",
+      "stage": "sunset",
+      "summary": "No side can yet imagine an honorable exit.",
+      "detailed_explanation": "No side can yet imagine an honorable exit. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 7, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_07",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "generated_by": "tools/expand_knowledge_base.js",
+    "rag_priority": "high",
+    "review_status": "needs_exact_critical_edition_verse_mapping"
+  },
+  "source_note": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. When this file uses public-domain summaries, K. M. Ganguli's English translation, traditional retellings, Purana-linked materials, or later regional traditions, the source status is named so retrieval can preserve uncertainty.",
+  "retrieval_chunks": [
+    {
+      "id": "day07_retrieval_chunk_001",
+      "topic": "battlefield atmosphere",
+      "title": "Day 7 retrieval note - battlefield atmosphere",
+      "content": "For Day 7, battlefield atmosphere should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "battlefield_atmosphere",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_002",
+      "topic": "formation logic",
+      "title": "Day 7 retrieval note - formation logic",
+      "content": "For Day 7, formation logic should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "formation_logic",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_003",
+      "topic": "commander intention",
+      "title": "Day 7 retrieval note - commander intention",
+      "content": "For Day 7, commander intention should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "commander_intention",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_004",
+      "topic": "Pandava response",
+      "title": "Day 7 retrieval note - Pandava response",
+      "content": "For Day 7, Pandava response should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_andava_response",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_005",
+      "topic": "Kaurava pressure",
+      "title": "Day 7 retrieval note - Kaurava pressure",
+      "content": "For Day 7, Kaurava pressure should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_aurava_pressure",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_006",
+      "topic": "Krishna's strategic presence",
+      "title": "Day 7 retrieval note - Krishna's strategic presence",
+      "content": "For Day 7, Krishna's strategic presence should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_rishna_s_strategic_presence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_007",
+      "topic": "Arjuna's role",
+      "title": "Day 7 retrieval note - Arjuna's role",
+      "content": "For Day 7, Arjuna's role should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_rjuna_s_role",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_008",
+      "topic": "Bhima's role",
+      "title": "Day 7 retrieval note - Bhima's role",
+      "content": "For Day 7, Bhima's role should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_hima_s_role",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_009",
+      "topic": "Yudhishthira's risk",
+      "title": "Day 7 retrieval note - Yudhishthira's risk",
+      "content": "For Day 7, Yudhishthira's risk should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_udhishthira_s_risk",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_010",
+      "topic": "Dhrishtadyumna's command",
+      "title": "Day 7 retrieval note - Dhrishtadyumna's command",
+      "content": "For Day 7, Dhrishtadyumna's command should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_hrishtadyumna_s_command",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_011",
+      "topic": "Drona's influence",
+      "title": "Day 7 retrieval note - Drona's influence",
+      "content": "For Day 7, Drona's influence should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_rona_s_influence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_012",
+      "topic": "Bhishma phase memory",
+      "title": "Day 7 retrieval note - Bhishma phase memory",
+      "content": "For Day 7, Bhishma phase memory should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_hishma_phase_memory",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_013",
+      "topic": "Karna phase memory",
+      "title": "Day 7 retrieval note - Karna phase memory",
+      "content": "For Day 7, Karna phase memory should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_arna_phase_memory",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_014",
+      "topic": "moral ambiguity",
+      "title": "Day 7 retrieval note - moral ambiguity",
+      "content": "For Day 7, moral ambiguity should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "moral_ambiguity",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_015",
+      "topic": "dharma-yuddha rules",
+      "title": "Day 7 retrieval note - dharma-yuddha rules",
+      "content": "For Day 7, dharma-yuddha rules should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "dharma_yuddha_rules",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_016",
+      "topic": "casualty pattern",
+      "title": "Day 7 retrieval note - casualty pattern",
+      "content": "For Day 7, casualty pattern should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "casualty_pattern",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_017",
+      "topic": "ordinary soldiers",
+      "title": "Day 7 retrieval note - ordinary soldiers",
+      "content": "For Day 7, ordinary soldiers should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "ordinary_soldiers",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_018",
+      "topic": "chariot warfare",
+      "title": "Day 7 retrieval note - chariot warfare",
+      "content": "For Day 7, chariot warfare should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "chariot_warfare",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_019",
+      "topic": "elephant warfare",
+      "title": "Day 7 retrieval note - elephant warfare",
+      "content": "For Day 7, elephant warfare should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "elephant_warfare",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_020",
+      "topic": "cavalry movement",
+      "title": "Day 7 retrieval note - cavalry movement",
+      "content": "For Day 7, cavalry movement should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "cavalry_movement",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_021",
+      "topic": "archery exchanges",
+      "title": "Day 7 retrieval note - archery exchanges",
+      "content": "For Day 7, archery exchanges should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "archery_exchanges",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_022",
+      "topic": "vow fulfillment",
+      "title": "Day 7 retrieval note - vow fulfillment",
+      "content": "For Day 7, vow fulfillment should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "vow_fulfillment",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_023",
+      "topic": "family grief",
+      "title": "Day 7 retrieval note - family grief",
+      "content": "For Day 7, family grief should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "family_grief",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_024",
+      "topic": "allied kingdoms",
+      "title": "Day 7 retrieval note - allied kingdoms",
+      "content": "For Day 7, allied kingdoms should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "allied_kingdoms",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_025",
+      "topic": "source caution",
+      "title": "Day 7 retrieval note - source caution",
+      "content": "For Day 7, source caution should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "source_caution",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_026",
+      "topic": "regional retelling caution",
+      "title": "Day 7 retrieval note - regional retelling caution",
+      "content": "For Day 7, regional retelling caution should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "regional_retelling_caution",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_027",
+      "topic": "Critical Edition verification",
+      "title": "Day 7 retrieval note - Critical Edition verification",
+      "content": "For Day 7, Critical Edition verification should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_ritical_dition_verification",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_028",
+      "topic": "RAG retrieval guidance",
+      "title": "Day 7 retrieval note - RAG retrieval guidance",
+      "content": "For Day 7, RAG retrieval guidance should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_retrieval_guidance",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_029",
+      "topic": "common misconception",
+      "title": "Day 7 retrieval note - common misconception",
+      "content": "For Day 7, common misconception should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "common_misconception",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_030",
+      "topic": "moral lesson",
+      "title": "Day 7 retrieval note - moral lesson",
+      "content": "For Day 7, moral lesson should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "moral_lesson",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_031",
+      "topic": "strategic consequence",
+      "title": "Day 7 retrieval note - strategic consequence",
+      "content": "For Day 7, strategic consequence should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "strategic_consequence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_032",
+      "topic": "sunrise-to-sunset chronology",
+      "title": "Day 7 retrieval note - sunrise-to-sunset chronology",
+      "content": "For Day 7, sunrise-to-sunset chronology should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "sunrise_to_sunset_chronology",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_033",
+      "topic": "after-war consequence",
+      "title": "Day 7 retrieval note - after-war consequence",
+      "content": "For Day 7, after-war consequence should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "after_war_consequence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_034",
+      "topic": "hidden gem",
+      "title": "Day 7 retrieval note - hidden gem",
+      "content": "For Day 7, hidden gem should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "hidden_gem",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_035",
+      "topic": "conversation context",
+      "title": "Day 7 retrieval note - conversation context",
+      "content": "For Day 7, conversation context should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "conversation_context",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_036",
+      "topic": "weapon context",
+      "title": "Day 7 retrieval note - weapon context",
+      "content": "For Day 7, weapon context should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "weapon_context",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_037",
+      "topic": "astra restraint",
+      "title": "Day 7 retrieval note - astra restraint",
+      "content": "For Day 7, astra restraint should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "astra_restraint",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_038",
+      "topic": "psychological pressure",
+      "title": "Day 7 retrieval note - psychological pressure",
+      "content": "For Day 7, psychological pressure should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "psychological_pressure",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_039",
+      "topic": "Duryodhana's anxiety",
+      "title": "Day 7 retrieval note - Duryodhana's anxiety",
+      "content": "For Day 7, Duryodhana's anxiety should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_uryodhana_s_anxiety",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_040",
+      "topic": "Sanjaya's narration",
+      "title": "Day 7 retrieval note - Sanjaya's narration",
+      "content": "For Day 7, Sanjaya's narration should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_anjaya_s_narration",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_041",
+      "topic": "Dhritarashtra's reception",
+      "title": "Day 7 retrieval note - Dhritarashtra's reception",
+      "content": "For Day 7, Dhritarashtra's reception should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_hritarashtra_s_reception",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_042",
+      "topic": "camp reaction",
+      "title": "Day 7 retrieval note - camp reaction",
+      "content": "For Day 7, camp reaction should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "camp_reaction",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_043",
+      "topic": "night boundary",
+      "title": "Day 7 retrieval note - night boundary",
+      "content": "For Day 7, night boundary should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "night_boundary",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_044",
+      "topic": "heroic code",
+      "title": "Day 7 retrieval note - heroic code",
+      "content": "For Day 7, heroic code should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "heroic_code",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_045",
+      "topic": "erosion of rules",
+      "title": "Day 7 retrieval note - erosion of rules",
+      "content": "For Day 7, erosion of rules should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "erosion_of_rules",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_046",
+      "topic": "Krishna as guide",
+      "title": "Day 7 retrieval note - Krishna as guide",
+      "content": "For Day 7, Krishna as guide should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "_rishna_as_guide",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_047",
+      "topic": "fate and agency",
+      "title": "Day 7 retrieval note - fate and agency",
+      "content": "For Day 7, fate and agency should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "fate_and_agency",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_048",
+      "topic": "teacher-student tension",
+      "title": "Day 7 retrieval note - teacher-student tension",
+      "content": "For Day 7, teacher-student tension should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "teacher_student_tension",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_049",
+      "topic": "kinship conflict",
+      "title": "Day 7 retrieval note - kinship conflict",
+      "content": "For Day 7, kinship conflict should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "kinship_conflict",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day07_retrieval_chunk_050",
+      "topic": "legacy",
+      "title": "Day 7 retrieval note - legacy",
+      "content": "For Day 7, legacy should be understood through the day's central arc: On the seventh day, many allied kings become prominent. The war is no longer only a family struggle between cousins; it is a subcontinental catastrophe drawing in Panchala, Matsya, Madra, Sindhu, Kashi, and other powers. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_07",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_07",
+        "legacy",
+        "rag_chunk"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "atman",
+  "file_type": "philosophy",
+  "title": "Atman",
+  "summary": "Seed philosophy concept for Krishna-guided RAG answers. Expand with Gita, Shanti Parva, Anushasana Parva, and narrative examples as separate source-labeled sections.",
+  "core_teachings": [],
+  "narrative_examples": [],
+  "common_misconceptions": [],
+  "references": {
+    "primary_text_policy": "Critical Edition preferred; preserve source labels for traditional, regional, Purana-linked, and later commentary material."
+  }
+}

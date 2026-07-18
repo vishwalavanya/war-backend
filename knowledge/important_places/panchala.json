@@ -1,0 +1,12 @@
+{
+  "id": "panchala",
+  "file_type": "important_place",
+  "name": "Panchala",
+  "summary": "Seed place file for Mahabharata RAG retrieval. Expand with parva references, associated characters, events, source status, and later pilgrimage or regional traditions where applicable.",
+  "associated_characters": [],
+  "associated_events": [],
+  "source_status": "Needs exact source mapping.",
+  "references": {
+    "primary_text_policy": "Critical Edition preferred; preserve source labels for traditional, regional, Purana-linked, and later commentary material."
+  }
+}

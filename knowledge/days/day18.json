@@ -1,0 +1,1912 @@
+{
+  "id": "day_18",
+  "file_type": "war_day",
+  "day_number": 18,
+  "title": "Day 18 - Shalya, Shakuni, and Duryodhana Fall",
+  "completion_status": "expanded_rag_foundation_needs_verse_level_enrichment",
+  "overview": {
+    "summary": "Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows.",
+    "result": "The Kaurava military cause collapses, but unresolved rage produces the Sauptika night massacre.",
+    "strategic_meaning": "Day 18 belongs to the shalya command phase and should be read as part of the war's cumulative escalation.",
+    "source_caution": "Exact adhyaya and verse references must be added from a verified Critical Edition or trusted Sanskrit edition before using this as a citation-grade scholarly file."
+  },
+  "battlefield_atmosphere": {
+    "description": "The eighteenth day is the sound of an ending that does not feel like peace. Victory and ruin arrive together.",
+    "sensory_details": [
+      "Dust raised by chariots, horses, elephants, and infantry.",
+      "Conches, drums, bowstrings, shouted names, and commanders' signals.",
+      "Broken standards, wounded animals, shattered chariots, and exhausted warriors.",
+      "The emotional pressure of kinship, vows, and public reputation."
+    ],
+    "emotional_climate": "The eighteenth day is the sound of an ending that does not feel like peace. Victory and ruin arrive together."
+  },
+  "sunrise_events": [
+    {
+      "id": "day18_event_001",
+      "title": "Shalya becomes the final Kaurava commander.",
+      "stage": "sunrise",
+      "summary": "Shalya becomes the final Kaurava commander.",
+      "detailed_explanation": "Shalya becomes the final Kaurava commander. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_002",
+      "title": "Shalya fights powerfully and initially troubles the Pandavas.",
+      "stage": "sunrise",
+      "summary": "Shalya fights powerfully and initially troubles the Pandavas.",
+      "detailed_explanation": "Shalya fights powerfully and initially troubles the Pandavas. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "army_formations": {
+    "kaurava": {
+      "commander": "shalya",
+      "description": "Shalya-led remnant Kaurava array; later single-combat mace duel outside formation warfare.",
+      "source_status": "Formation labels require verse-level validation."
+    },
+    "pandava": {
+      "commander": "dhrishtadyumna",
+      "description": "Pandava counter-formation organized around protecting Yudhishthira, enabling Arjuna and Bhima, and answering the day's main Kaurava threat.",
+      "source_status": "Formation labels require verse-level validation."
+    }
+  },
+  "major_commanders": {
+    "kaurava": [
+      "shalya",
+      "duryodhana",
+      "kripa",
+      "ashvatthama",
+      "karna",
+      "shalya"
+    ],
+    "pandava": [
+      "dhrishtadyumna",
+      "yudhishthira",
+      "arjuna",
+      "bhima",
+      "satyaki",
+      "krishna_noncombatant"
+    ]
+  },
+  "important_warriors": {
+    "kaurava_side": [
+      "bhishma",
+      "drona",
+      "karna",
+      "kripa",
+      "ashvatthama",
+      "shalya",
+      "duryodhana",
+      "jayadratha",
+      "shakuni"
+    ],
+    "pandava_side": [
+      "krishna",
+      "arjuna",
+      "bhima",
+      "yudhishthira",
+      "nakula",
+      "sahadeva",
+      "dhrishtadyumna",
+      "satyaki",
+      "abhimanyu",
+      "shikhandi",
+      "ghatotkacha"
+    ]
+  },
+  "every_important_duel": [
+    {
+      "id": "day18_duel_001",
+      "title": "Combat focus 1",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Shalya becomes the final Kaurava commander.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day18_duel_002",
+      "title": "Combat focus 2",
+      "warriors_or_groups": [
+        "arjuna",
+        "abhimanyu"
+      ],
+      "description": "Shalya fights powerfully and initially troubles the Pandavas.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day18_duel_003",
+      "title": "Combat focus 3",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Yudhishthira kills Shalya, an important reversal because Yudhishthira is not usually the most aggressive Pandava fighter.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day18_duel_004",
+      "title": "Combat focus 4",
+      "warriors_or_groups": [
+        "yudhishthira",
+        "drona"
+      ],
+      "description": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of the dice-game.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day18_duel_005",
+      "title": "Combat focus 5",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "The Kaurava army collapses almost completely.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day18_duel_006",
+      "title": "Combat focus 6",
+      "warriors_or_groups": [
+        "satyaki",
+        "shalya"
+      ],
+      "description": "Duryodhana withdraws and hides in a lake.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day18_duel_007",
+      "title": "Combat focus 7",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "The Pandavas find and challenge Duryodhana.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day18_duel_008",
+      "title": "Combat focus 8",
+      "warriors_or_groups": [
+        "bhishma",
+        "ashvatthama"
+      ],
+      "description": "Duryodhana chooses mace combat and faces Bhima.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    }
+  ],
+  "every_conversation": [
+    {
+      "id": "day18_conversation_001",
+      "participants": [
+        "duryodhana",
+        "shalya"
+      ],
+      "title": "Duryodhana presses his commander",
+      "summary": "Duryodhana's recurring wartime pattern is to measure the commander's performance against his desire for Pandava destruction. On Day 18, this should be retrieved as political pressure on shalya."
+    },
+    {
+      "id": "day18_conversation_002",
+      "participants": [
+        "krishna",
+        "arjuna"
+      ],
+      "title": "Krishna interprets the battlefield for Arjuna",
+      "summary": "Krishna's guidance remains active beyond the Gita. On Day 18, his role should be understood as strategic, moral, and psychological guidance."
+    },
+    {
+      "id": "day18_conversation_003",
+      "participants": [
+        "pandava_commanders"
+      ],
+      "title": "Pandava commanders respond to the day's crisis",
+      "summary": "The Pandavas repeatedly consult, reposition, and respond to pressure. Day 18's crisis is: The Kaurava military cause collapses, but unresolved rage produces the Sauptika night massacre."
+    }
+  ],
+  "every_strategy": [
+    {
+      "id": "day18_strategy_001",
+      "side": "kaurava",
+      "title": "shalya command objective",
+      "explanation": "The Kaurava strategy on Day 18 centers on using shalya's strengths to break Pandava cohesion. Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows."
+    },
+    {
+      "id": "day18_strategy_002",
+      "side": "pandava",
+      "title": "Preserve Yudhishthira and exploit elite warriors",
+      "explanation": "The Pandavas must keep their king safe while allowing Arjuna, Bhima, Satyaki, Dhrishtadyumna, Abhimanyu, or Ghatotkacha to answer local crises."
+    },
+    {
+      "id": "day18_strategy_003",
+      "side": "krishna",
+      "title": "Maintain dharmic direction under pressure",
+      "explanation": "Krishna's strategy is never merely tactical; he preserves the conditions under which the Pandavas can act without losing sight of dharma."
+    }
+  ],
+  "important_decisions": [
+    {
+      "id": "day18_decision_001",
+      "decision": "Shalya becomes the final Kaurava commander.",
+      "consequence": "Shalya becomes the final Kaurava commander. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day18_decision_002",
+      "decision": "Shalya fights powerfully and initially troubles the Pandavas.",
+      "consequence": "Shalya fights powerfully and initially troubles the Pandavas. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day18_decision_003",
+      "decision": "Yudhishthira kills Shalya, an important reversal because Yudhishthira i...",
+      "consequence": "Yudhishthira kills Shalya, an important reversal because Yudhishthira is not usually the most aggressive Pandava fighter. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day18_decision_004",
+      "decision": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of t...",
+      "consequence": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of the dice-game. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day18_decision_005",
+      "decision": "The Kaurava army collapses almost completely.",
+      "consequence": "The Kaurava army collapses almost completely. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote."
+    }
+  ],
+  "weapons_used": [
+    {
+      "id": "gandiva",
+      "user": "arjuna",
+      "note": "Arjuna's primary bow."
+    },
+    {
+      "id": "gada",
+      "user": "bhima",
+      "note": "Bhima's signature mace tradition and close-combat identity."
+    },
+    {
+      "id": "ordinary_bows",
+      "user": "many warriors",
+      "note": "Primary weapon system of chariot warfare."
+    },
+    {
+      "id": "spears_swords_lances",
+      "user": "infantry_cavalry_chariot_warriors",
+      "note": "Common conventional weapons."
+    }
+  ],
+  "astras_used": {
+    "summary": "Add exact astra usage only after verse-level validation. Do not invent divine-weapon use from generic battle language.",
+    "retrieval_note": "Many warriors possess astras, but possession is not the same as use."
+  },
+  "casualties": {
+    "overview": "Day 18 produces heavy casualties. Shalya Shakuni Duryodhana mortally wounded remaining Kaurava forces",
+    "named_deaths_or_removals": [
+      "Shalya",
+      "Shakuni",
+      "Duryodhana mortally wounded",
+      "remaining Kaurava forces"
+    ],
+    "source_status": "Named casualty timing must be checked against the chosen textual baseline."
+  },
+  "deaths": [
+    {
+      "id": "day18_death_001",
+      "description": "Shalya",
+      "source_status": "Expanded day-level casualty note; verify exact text before citation."
+    },
+    {
+      "id": "day18_death_002",
+      "description": "Shakuni",
+      "source_status": "Expanded day-level casualty note; verify exact text before citation."
+    },
+    {
+      "id": "day18_death_003",
+      "description": "Duryodhana mortally wounded",
+      "source_status": "Expanded day-level casualty note; verify exact text before citation."
+    },
+    {
+      "id": "day18_death_004",
+      "description": "remaining Kaurava forces",
+      "source_status": "Expanded day-level casualty note; verify exact text before citation."
+    }
+  ],
+  "heroes": [
+    {
+      "id": "krishna",
+      "reason": "Important to Day 18's Pandava survival or moral direction."
+    },
+    {
+      "id": "arjuna",
+      "reason": "Important to Day 18's Pandava survival or moral direction."
+    },
+    {
+      "id": "bhima",
+      "reason": "Important to Day 18's Pandava survival or moral direction."
+    },
+    {
+      "id": "yudhishthira",
+      "reason": "Important to Day 18's Pandava survival or moral direction."
+    },
+    {
+      "id": "dhrishtadyumna",
+      "reason": "Important to Day 18's Pandava survival or moral direction."
+    }
+  ],
+  "villains": [
+    {
+      "id": "duryodhana",
+      "reason": "Important to Day 18's pressure, injustice, or tragic momentum."
+    },
+    {
+      "id": "adharma",
+      "reason": "Important to Day 18's pressure, injustice, or tragic momentum."
+    }
+  ],
+  "turning_points": [
+    {
+      "id": "day18_turning_point_001",
+      "event": "The Kaurava military cause collapses, but unresolved rage produces the Sauptika night massacre.",
+      "significance": "This is the retrieval center for the day."
+    }
+  ],
+  "moral_lessons": [
+    {
+      "id": "day18_lesson_001",
+      "lesson": "Dharma must be protected under changing conditions.",
+      "explanation": "Day 18 shows that dharma is tested not once but repeatedly as tactics, vows, grief, and survival pressure change."
+    },
+    {
+      "id": "day18_lesson_002",
+      "lesson": "Victory gained through compromised means leaves residue.",
+      "explanation": "The war increasingly shows that even necessary action can carry moral cost."
+    }
+  ],
+  "interesting_observations": [
+    {
+      "id": "day18_observation_001",
+      "observation": "For Day 18, battlefield atmosphere should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_002",
+      "observation": "For Day 18, formation logic should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_003",
+      "observation": "For Day 18, commander intention should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_004",
+      "observation": "For Day 18, Pandava response should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_005",
+      "observation": "For Day 18, Kaurava pressure should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_006",
+      "observation": "For Day 18, Krishna's strategic presence should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_007",
+      "observation": "For Day 18, Arjuna's role should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_008",
+      "observation": "For Day 18, Bhima's role should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_009",
+      "observation": "For Day 18, Yudhishthira's risk should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_010",
+      "observation": "For Day 18, Dhrishtadyumna's command should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_011",
+      "observation": "For Day 18, Drona's influence should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_012",
+      "observation": "For Day 18, Bhishma phase memory should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_013",
+      "observation": "For Day 18, Karna phase memory should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_014",
+      "observation": "For Day 18, moral ambiguity should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_015",
+      "observation": "For Day 18, dharma-yuddha rules should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_016",
+      "observation": "For Day 18, casualty pattern should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_017",
+      "observation": "For Day 18, ordinary soldiers should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_018",
+      "observation": "For Day 18, chariot warfare should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_019",
+      "observation": "For Day 18, elephant warfare should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day18_observation_020",
+      "observation": "For Day 18, cavalry movement should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    }
+  ],
+  "lesser_known_incidents": [
+    {
+      "id": "day18_lesser_001",
+      "title": "Shalya becomes the final Kaurava commander.",
+      "summary": "Shalya becomes the final Kaurava commander. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day18_lesser_002",
+      "title": "Shalya fights powerfully and initially troubles the Pandavas.",
+      "summary": "Shalya fights powerfully and initially troubles the Pandavas. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day18_lesser_003",
+      "title": "Yudhishthira kills Shalya, an important reversal because Yudhishthira i...",
+      "summary": "Yudhishthira kills Shalya, an important reversal because Yudhishthira is not usually the most aggressive Pandava fighter. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day18_lesser_004",
+      "title": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of t...",
+      "summary": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of the dice-game. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day18_lesser_005",
+      "title": "The Kaurava army collapses almost completely.",
+      "summary": "The Kaurava army collapses almost completely. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day18_lesser_006",
+      "title": "Duryodhana withdraws and hides in a lake.",
+      "summary": "Duryodhana withdraws and hides in a lake. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    }
+  ],
+  "hidden_gems": [
+    {
+      "id": "day18_hidden_005",
+      "title": "The Kaurava army collapses almost completely.",
+      "summary": "Hidden retrieval angle: The Kaurava army collapses almost completely. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day18_hidden_006",
+      "title": "Duryodhana withdraws and hides in a lake.",
+      "summary": "Hidden retrieval angle: Duryodhana withdraws and hides in a lake. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day18_hidden_007",
+      "title": "The Pandavas find and challenge Duryodhana.",
+      "summary": "Hidden retrieval angle: The Pandavas find and challenge Duryodhana. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day18_hidden_008",
+      "title": "Duryodhana chooses mace combat and faces Bhima.",
+      "summary": "Hidden retrieval angle: Duryodhana chooses mace combat and faces Bhima. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day18_hidden_009",
+      "title": "Krishna signals or reminds Bhima of the thigh vow in many traditional i...",
+      "summary": "Hidden retrieval angle: Krishna signals or reminds Bhima of the thigh vow in many traditional interpretations. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day18_hidden_010",
+      "title": "Bhima strikes Duryodhana's thigh; the war formally ends, but Ashvattham...",
+      "summary": "Hidden retrieval angle: Bhima strikes Duryodhana's thigh; the war formally ends, but Ashvatthama's night revenge remains. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    }
+  ],
+  "frequently_asked_questions": [
+    {
+      "id": "day18_faq_001",
+      "question": "What is the main event of this day?",
+      "answer": "Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows."
+    },
+    {
+      "id": "day18_faq_002",
+      "question": "Who commanded the Kaurava army?",
+      "answer": "The Kaurava commander on Day 18 was shalya."
+    },
+    {
+      "id": "day18_faq_003",
+      "question": "Was the day decisive?",
+      "answer": "The day is decisive only in relation to its turning point: The Kaurava military cause collapses, but unresolved rage produces the Sauptika night massacre."
+    },
+    {
+      "id": "day18_faq_004",
+      "question": "What should a chatbot avoid saying?",
+      "answer": "Avoid flattening all traditions into one certainty. Preserve source-status labels and mention when exact Critical Edition verse mapping is still pending."
+    },
+    {
+      "id": "day18_faq_005",
+      "question": "How does Krishna guide this day?",
+      "answer": "Krishna guides through counsel, timing, chariot movement, and moral interpretation rather than ordinary weapon-bearing combat."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "id": "day18_misconception_001",
+      "misconception": "The day can be reduced to one duel.",
+      "correction": "Most war days involve many simultaneous sectors; the famous event is only the retrieval center, not the whole day."
+    },
+    {
+      "id": "day18_misconception_002",
+      "misconception": "All day-by-day summaries are identical.",
+      "correction": "The broad sequence is stable, but named incidents and timing can vary by recension and retelling."
+    },
+    {
+      "id": "day18_misconception_003",
+      "misconception": "Only royal heroes matter.",
+      "correction": "The epic repeatedly evokes mass suffering among ordinary soldiers, animals, and allied houses."
+    },
+    {
+      "id": "day18_misconception_004",
+      "misconception": "Krishna is passive because he does not wield weapons.",
+      "correction": "Krishna's noncombatant role is one of the most active strategic forces in the war."
+    }
+  ],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. When this file uses public-domain summaries, K. M. Ganguli's English translation, traditional retellings, Purana-linked materials, or later regional traditions, the source status is named so retrieval can preserve uncertainty.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      },
+      {
+        "id": "vyasaonline_parva_structure",
+        "title": "VyasaOnline parva structure summaries",
+        "url": "https://www.vyasaonline.com/",
+        "source_role": "Secondary navigation aid for parva and sub-parva structure."
+      }
+    ]
+  },
+  "related_characters": [
+    "krishna",
+    "arjuna",
+    "bhima",
+    "yudhishthira",
+    "dhrishtadyumna",
+    "satyaki",
+    "abhimanyu",
+    "bhishma",
+    "drona",
+    "karna",
+    "shalya",
+    "duryodhana",
+    "ashvatthama"
+  ],
+  "related_weapons": [
+    "gandiva",
+    "gada",
+    "brahmastra",
+    "ordinary_bows"
+  ],
+  "related_kingdoms": [
+    "kuru",
+    "panchala",
+    "matsya",
+    "madra",
+    "dwaraka",
+    "sindhu"
+  ],
+  "chronological_timeline": [
+    {
+      "id": "day18_event_001",
+      "title": "Shalya becomes the final Kaurava commander.",
+      "stage": "sunrise",
+      "summary": "Shalya becomes the final Kaurava commander.",
+      "detailed_explanation": "Shalya becomes the final Kaurava commander. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_002",
+      "title": "Shalya fights powerfully and initially troubles the Pandavas.",
+      "stage": "sunrise",
+      "summary": "Shalya fights powerfully and initially troubles the Pandavas.",
+      "detailed_explanation": "Shalya fights powerfully and initially troubles the Pandavas. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_003",
+      "title": "Yudhishthira kills Shalya, an important reversal because Yudhishthira i...",
+      "stage": "main_battle",
+      "summary": "Yudhishthira kills Shalya, an important reversal because Yudhishthira is not usually the most aggressive Pandava fighter.",
+      "detailed_explanation": "Yudhishthira kills Shalya, an important reversal because Yudhishthira is not usually the most aggressive Pandava fighter. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_004",
+      "title": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of t...",
+      "stage": "main_battle",
+      "summary": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of the dice-game.",
+      "detailed_explanation": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of the dice-game. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_005",
+      "title": "The Kaurava army collapses almost completely.",
+      "stage": "main_battle",
+      "summary": "The Kaurava army collapses almost completely.",
+      "detailed_explanation": "The Kaurava army collapses almost completely. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_006",
+      "title": "Duryodhana withdraws and hides in a lake.",
+      "stage": "main_battle",
+      "summary": "Duryodhana withdraws and hides in a lake.",
+      "detailed_explanation": "Duryodhana withdraws and hides in a lake. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_007",
+      "title": "The Pandavas find and challenge Duryodhana.",
+      "stage": "main_battle",
+      "summary": "The Pandavas find and challenge Duryodhana.",
+      "detailed_explanation": "The Pandavas find and challenge Duryodhana. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_008",
+      "title": "Duryodhana chooses mace combat and faces Bhima.",
+      "stage": "afternoon",
+      "summary": "Duryodhana chooses mace combat and faces Bhima.",
+      "detailed_explanation": "Duryodhana chooses mace combat and faces Bhima. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_009",
+      "title": "Krishna signals or reminds Bhima of the thigh vow in many traditional i...",
+      "stage": "afternoon",
+      "summary": "Krishna signals or reminds Bhima of the thigh vow in many traditional interpretations.",
+      "detailed_explanation": "Krishna signals or reminds Bhima of the thigh vow in many traditional interpretations. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_010",
+      "title": "Bhima strikes Duryodhana's thigh; the war formally ends, but Ashvattham...",
+      "stage": "sunset",
+      "summary": "Bhima strikes Duryodhana's thigh; the war formally ends, but Ashvatthama's night revenge remains.",
+      "detailed_explanation": "Bhima strikes Duryodhana's thigh; the war formally ends, but Ashvatthama's night revenge remains. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "sunrise_to_sunset_full_sequence": [
+    {
+      "id": "day18_event_001",
+      "title": "Shalya becomes the final Kaurava commander.",
+      "stage": "sunrise",
+      "summary": "Shalya becomes the final Kaurava commander.",
+      "detailed_explanation": "Shalya becomes the final Kaurava commander. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_002",
+      "title": "Shalya fights powerfully and initially troubles the Pandavas.",
+      "stage": "sunrise",
+      "summary": "Shalya fights powerfully and initially troubles the Pandavas.",
+      "detailed_explanation": "Shalya fights powerfully and initially troubles the Pandavas. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_003",
+      "title": "Yudhishthira kills Shalya, an important reversal because Yudhishthira i...",
+      "stage": "main_battle",
+      "summary": "Yudhishthira kills Shalya, an important reversal because Yudhishthira is not usually the most aggressive Pandava fighter.",
+      "detailed_explanation": "Yudhishthira kills Shalya, an important reversal because Yudhishthira is not usually the most aggressive Pandava fighter. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_004",
+      "title": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of t...",
+      "stage": "main_battle",
+      "summary": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of the dice-game.",
+      "detailed_explanation": "Sahadeva kills Shakuni, fulfilling vengeance against the architect of the dice-game. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_005",
+      "title": "The Kaurava army collapses almost completely.",
+      "stage": "main_battle",
+      "summary": "The Kaurava army collapses almost completely.",
+      "detailed_explanation": "The Kaurava army collapses almost completely. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_006",
+      "title": "Duryodhana withdraws and hides in a lake.",
+      "stage": "main_battle",
+      "summary": "Duryodhana withdraws and hides in a lake.",
+      "detailed_explanation": "Duryodhana withdraws and hides in a lake. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_007",
+      "title": "The Pandavas find and challenge Duryodhana.",
+      "stage": "main_battle",
+      "summary": "The Pandavas find and challenge Duryodhana.",
+      "detailed_explanation": "The Pandavas find and challenge Duryodhana. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_008",
+      "title": "Duryodhana chooses mace combat and faces Bhima.",
+      "stage": "afternoon",
+      "summary": "Duryodhana chooses mace combat and faces Bhima.",
+      "detailed_explanation": "Duryodhana chooses mace combat and faces Bhima. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_009",
+      "title": "Krishna signals or reminds Bhima of the thigh vow in many traditional i...",
+      "stage": "afternoon",
+      "summary": "Krishna signals or reminds Bhima of the thigh vow in many traditional interpretations.",
+      "detailed_explanation": "Krishna signals or reminds Bhima of the thigh vow in many traditional interpretations. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day18_event_010",
+      "title": "Bhima strikes Duryodhana's thigh; the war formally ends, but Ashvattham...",
+      "stage": "sunset",
+      "summary": "Bhima strikes Duryodhana's thigh; the war formally ends, but Ashvatthama's night revenge remains.",
+      "detailed_explanation": "Bhima strikes Duryodhana's thigh; the war formally ends, but Ashvatthama's night revenge remains. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 18, the commander shalya, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_18",
+        "shalya",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "generated_by": "tools/expand_knowledge_base.js",
+    "rag_priority": "very_high",
+    "review_status": "needs_exact_critical_edition_verse_mapping"
+  },
+  "source_note": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. When this file uses public-domain summaries, K. M. Ganguli's English translation, traditional retellings, Purana-linked materials, or later regional traditions, the source status is named so retrieval can preserve uncertainty.",
+  "retrieval_chunks": [
+    {
+      "id": "day18_retrieval_chunk_001",
+      "topic": "battlefield atmosphere",
+      "title": "Day 18 retrieval note - battlefield atmosphere",
+      "content": "For Day 18, battlefield atmosphere should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "battlefield_atmosphere",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_002",
+      "topic": "formation logic",
+      "title": "Day 18 retrieval note - formation logic",
+      "content": "For Day 18, formation logic should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "formation_logic",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_003",
+      "topic": "commander intention",
+      "title": "Day 18 retrieval note - commander intention",
+      "content": "For Day 18, commander intention should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "commander_intention",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_004",
+      "topic": "Pandava response",
+      "title": "Day 18 retrieval note - Pandava response",
+      "content": "For Day 18, Pandava response should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_andava_response",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_005",
+      "topic": "Kaurava pressure",
+      "title": "Day 18 retrieval note - Kaurava pressure",
+      "content": "For Day 18, Kaurava pressure should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_aurava_pressure",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_006",
+      "topic": "Krishna's strategic presence",
+      "title": "Day 18 retrieval note - Krishna's strategic presence",
+      "content": "For Day 18, Krishna's strategic presence should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_rishna_s_strategic_presence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_007",
+      "topic": "Arjuna's role",
+      "title": "Day 18 retrieval note - Arjuna's role",
+      "content": "For Day 18, Arjuna's role should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_rjuna_s_role",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_008",
+      "topic": "Bhima's role",
+      "title": "Day 18 retrieval note - Bhima's role",
+      "content": "For Day 18, Bhima's role should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_hima_s_role",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_009",
+      "topic": "Yudhishthira's risk",
+      "title": "Day 18 retrieval note - Yudhishthira's risk",
+      "content": "For Day 18, Yudhishthira's risk should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_udhishthira_s_risk",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_010",
+      "topic": "Dhrishtadyumna's command",
+      "title": "Day 18 retrieval note - Dhrishtadyumna's command",
+      "content": "For Day 18, Dhrishtadyumna's command should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_hrishtadyumna_s_command",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_011",
+      "topic": "Drona's influence",
+      "title": "Day 18 retrieval note - Drona's influence",
+      "content": "For Day 18, Drona's influence should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_rona_s_influence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_012",
+      "topic": "Bhishma phase memory",
+      "title": "Day 18 retrieval note - Bhishma phase memory",
+      "content": "For Day 18, Bhishma phase memory should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_hishma_phase_memory",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_013",
+      "topic": "Karna phase memory",
+      "title": "Day 18 retrieval note - Karna phase memory",
+      "content": "For Day 18, Karna phase memory should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_arna_phase_memory",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_014",
+      "topic": "moral ambiguity",
+      "title": "Day 18 retrieval note - moral ambiguity",
+      "content": "For Day 18, moral ambiguity should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "moral_ambiguity",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_015",
+      "topic": "dharma-yuddha rules",
+      "title": "Day 18 retrieval note - dharma-yuddha rules",
+      "content": "For Day 18, dharma-yuddha rules should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "dharma_yuddha_rules",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_016",
+      "topic": "casualty pattern",
+      "title": "Day 18 retrieval note - casualty pattern",
+      "content": "For Day 18, casualty pattern should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "casualty_pattern",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_017",
+      "topic": "ordinary soldiers",
+      "title": "Day 18 retrieval note - ordinary soldiers",
+      "content": "For Day 18, ordinary soldiers should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "ordinary_soldiers",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_018",
+      "topic": "chariot warfare",
+      "title": "Day 18 retrieval note - chariot warfare",
+      "content": "For Day 18, chariot warfare should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "chariot_warfare",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_019",
+      "topic": "elephant warfare",
+      "title": "Day 18 retrieval note - elephant warfare",
+      "content": "For Day 18, elephant warfare should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "elephant_warfare",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_020",
+      "topic": "cavalry movement",
+      "title": "Day 18 retrieval note - cavalry movement",
+      "content": "For Day 18, cavalry movement should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "cavalry_movement",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_021",
+      "topic": "archery exchanges",
+      "title": "Day 18 retrieval note - archery exchanges",
+      "content": "For Day 18, archery exchanges should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "archery_exchanges",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_022",
+      "topic": "vow fulfillment",
+      "title": "Day 18 retrieval note - vow fulfillment",
+      "content": "For Day 18, vow fulfillment should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "vow_fulfillment",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_023",
+      "topic": "family grief",
+      "title": "Day 18 retrieval note - family grief",
+      "content": "For Day 18, family grief should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "family_grief",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_024",
+      "topic": "allied kingdoms",
+      "title": "Day 18 retrieval note - allied kingdoms",
+      "content": "For Day 18, allied kingdoms should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "allied_kingdoms",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_025",
+      "topic": "source caution",
+      "title": "Day 18 retrieval note - source caution",
+      "content": "For Day 18, source caution should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "source_caution",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_026",
+      "topic": "regional retelling caution",
+      "title": "Day 18 retrieval note - regional retelling caution",
+      "content": "For Day 18, regional retelling caution should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "regional_retelling_caution",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_027",
+      "topic": "Critical Edition verification",
+      "title": "Day 18 retrieval note - Critical Edition verification",
+      "content": "For Day 18, Critical Edition verification should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_ritical_dition_verification",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_028",
+      "topic": "RAG retrieval guidance",
+      "title": "Day 18 retrieval note - RAG retrieval guidance",
+      "content": "For Day 18, RAG retrieval guidance should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_retrieval_guidance",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_029",
+      "topic": "common misconception",
+      "title": "Day 18 retrieval note - common misconception",
+      "content": "For Day 18, common misconception should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "common_misconception",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_030",
+      "topic": "moral lesson",
+      "title": "Day 18 retrieval note - moral lesson",
+      "content": "For Day 18, moral lesson should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "moral_lesson",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_031",
+      "topic": "strategic consequence",
+      "title": "Day 18 retrieval note - strategic consequence",
+      "content": "For Day 18, strategic consequence should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "strategic_consequence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_032",
+      "topic": "sunrise-to-sunset chronology",
+      "title": "Day 18 retrieval note - sunrise-to-sunset chronology",
+      "content": "For Day 18, sunrise-to-sunset chronology should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "sunrise_to_sunset_chronology",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_033",
+      "topic": "after-war consequence",
+      "title": "Day 18 retrieval note - after-war consequence",
+      "content": "For Day 18, after-war consequence should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "after_war_consequence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_034",
+      "topic": "hidden gem",
+      "title": "Day 18 retrieval note - hidden gem",
+      "content": "For Day 18, hidden gem should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "hidden_gem",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_035",
+      "topic": "conversation context",
+      "title": "Day 18 retrieval note - conversation context",
+      "content": "For Day 18, conversation context should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "conversation_context",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_036",
+      "topic": "weapon context",
+      "title": "Day 18 retrieval note - weapon context",
+      "content": "For Day 18, weapon context should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "weapon_context",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_037",
+      "topic": "astra restraint",
+      "title": "Day 18 retrieval note - astra restraint",
+      "content": "For Day 18, astra restraint should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "astra_restraint",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_038",
+      "topic": "psychological pressure",
+      "title": "Day 18 retrieval note - psychological pressure",
+      "content": "For Day 18, psychological pressure should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "psychological_pressure",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_039",
+      "topic": "Duryodhana's anxiety",
+      "title": "Day 18 retrieval note - Duryodhana's anxiety",
+      "content": "For Day 18, Duryodhana's anxiety should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_uryodhana_s_anxiety",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_040",
+      "topic": "Sanjaya's narration",
+      "title": "Day 18 retrieval note - Sanjaya's narration",
+      "content": "For Day 18, Sanjaya's narration should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_anjaya_s_narration",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_041",
+      "topic": "Dhritarashtra's reception",
+      "title": "Day 18 retrieval note - Dhritarashtra's reception",
+      "content": "For Day 18, Dhritarashtra's reception should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_hritarashtra_s_reception",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_042",
+      "topic": "camp reaction",
+      "title": "Day 18 retrieval note - camp reaction",
+      "content": "For Day 18, camp reaction should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "camp_reaction",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_043",
+      "topic": "night boundary",
+      "title": "Day 18 retrieval note - night boundary",
+      "content": "For Day 18, night boundary should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "night_boundary",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_044",
+      "topic": "heroic code",
+      "title": "Day 18 retrieval note - heroic code",
+      "content": "For Day 18, heroic code should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "heroic_code",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_045",
+      "topic": "erosion of rules",
+      "title": "Day 18 retrieval note - erosion of rules",
+      "content": "For Day 18, erosion of rules should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "erosion_of_rules",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_046",
+      "topic": "Krishna as guide",
+      "title": "Day 18 retrieval note - Krishna as guide",
+      "content": "For Day 18, Krishna as guide should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "_rishna_as_guide",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_047",
+      "topic": "fate and agency",
+      "title": "Day 18 retrieval note - fate and agency",
+      "content": "For Day 18, fate and agency should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "fate_and_agency",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_048",
+      "topic": "teacher-student tension",
+      "title": "Day 18 retrieval note - teacher-student tension",
+      "content": "For Day 18, teacher-student tension should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "teacher_student_tension",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_049",
+      "topic": "kinship conflict",
+      "title": "Day 18 retrieval note - kinship conflict",
+      "content": "For Day 18, kinship conflict should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "kinship_conflict",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day18_retrieval_chunk_050",
+      "topic": "legacy",
+      "title": "Day 18 retrieval note - legacy",
+      "content": "For Day 18, legacy should be understood through the day's central arc: Shalya commands the final Kaurava army and is killed by Yudhishthira. Sahadeva kills Shakuni. The surviving Kaurava force collapses. Duryodhana hides in a lake, is challenged, and fights Bhima in a mace duel. Bhima strikes his thigh, fulfilling his vow but violating mace-war convention. The formal war ends, though Ashvatthama's night massacre follows. The RAG system should answer with source-aware language, identify the Kaurava commander as shalya, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_18",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "shalya"
+      ],
+      "retrieval_tags": [
+        "day_18",
+        "legacy",
+        "rag_chunk"
+      ]
+    }
+  ]
+}

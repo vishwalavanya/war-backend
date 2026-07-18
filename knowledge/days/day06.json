@@ -1,0 +1,1894 @@
+{
+  "id": "day_06",
+  "file_type": "war_day",
+  "day_number": 6,
+  "title": "Day 6 - Formations, Pressure, and Command Discipline",
+  "completion_status": "expanded_rag_foundation_needs_verse_level_enrichment",
+  "overview": {
+    "summary": "The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki.",
+    "result": "The Pandavas learn that surviving Bhishma requires organized endurance as much as heroic attack.",
+    "strategic_meaning": "Day 6 belongs to the bhishma command phase and should be read as part of the war's cumulative escalation.",
+    "source_caution": "Exact adhyaya and verse references must be added from a verified Critical Edition or trusted Sanskrit edition before using this as a citation-grade scholarly file."
+  },
+  "battlefield_atmosphere": {
+    "description": "The armies are no longer astonished by war; they are hardened by repetition. Commanders now fight not only opponents but fatigue and panic.",
+    "sensory_details": [
+      "Dust raised by chariots, horses, elephants, and infantry.",
+      "Conches, drums, bowstrings, shouted names, and commanders' signals.",
+      "Broken standards, wounded animals, shattered chariots, and exhausted warriors.",
+      "The emotional pressure of kinship, vows, and public reputation."
+    ],
+    "emotional_climate": "The armies are no longer astonished by war; they are hardened by repetition. Commanders now fight not only opponents but fatigue and panic."
+  },
+  "sunrise_events": [
+    {
+      "id": "day06_event_001",
+      "title": "Both armies form deliberate arrays before sunrise fighting.",
+      "stage": "sunrise",
+      "summary": "Both armies form deliberate arrays before sunrise fighting.",
+      "detailed_explanation": "Both armies form deliberate arrays before sunrise fighting. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_002",
+      "title": "Bhishma uses his experience to direct pressure at weak points.",
+      "stage": "sunrise",
+      "summary": "Bhishma uses his experience to direct pressure at weak points.",
+      "detailed_explanation": "Bhishma uses his experience to direct pressure at weak points. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "army_formations": {
+    "kaurava": {
+      "commander": "bhishma",
+      "description": "Formation warfare is prominent; specific labels should be tied to the exact source used in retrieval.",
+      "source_status": "Formation labels require verse-level validation."
+    },
+    "pandava": {
+      "commander": "dhrishtadyumna",
+      "description": "Pandava counter-formation organized around protecting Yudhishthira, enabling Arjuna and Bhima, and answering the day's main Kaurava threat.",
+      "source_status": "Formation labels require verse-level validation."
+    }
+  },
+  "major_commanders": {
+    "kaurava": [
+      "bhishma",
+      "duryodhana",
+      "kripa",
+      "ashvatthama",
+      "karna",
+      "shalya"
+    ],
+    "pandava": [
+      "dhrishtadyumna",
+      "yudhishthira",
+      "arjuna",
+      "bhima",
+      "satyaki",
+      "krishna_noncombatant"
+    ]
+  },
+  "important_warriors": {
+    "kaurava_side": [
+      "bhishma",
+      "drona",
+      "karna",
+      "kripa",
+      "ashvatthama",
+      "shalya",
+      "duryodhana",
+      "jayadratha",
+      "shakuni"
+    ],
+    "pandava_side": [
+      "krishna",
+      "arjuna",
+      "bhima",
+      "yudhishthira",
+      "nakula",
+      "sahadeva",
+      "dhrishtadyumna",
+      "satyaki",
+      "abhimanyu",
+      "shikhandi",
+      "ghatotkacha"
+    ]
+  },
+  "every_important_duel": [
+    {
+      "id": "day06_duel_001",
+      "title": "Combat focus 1",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Both armies form deliberate arrays before sunrise fighting.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day06_duel_002",
+      "title": "Combat focus 2",
+      "warriors_or_groups": [
+        "arjuna",
+        "abhimanyu"
+      ],
+      "description": "Bhishma uses his experience to direct pressure at weak points.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day06_duel_003",
+      "title": "Combat focus 3",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Dhrishtadyumna keeps Pandava divisions from being isolated.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day06_duel_004",
+      "title": "Combat focus 4",
+      "warriors_or_groups": [
+        "yudhishthira",
+        "drona"
+      ],
+      "description": "Arjuna protects key warriors and destroys advancing troops.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day06_duel_005",
+      "title": "Combat focus 5",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Bhima creates gaps through brute-force assaults.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day06_duel_006",
+      "title": "Combat focus 6",
+      "warriors_or_groups": [
+        "satyaki",
+        "shalya"
+      ],
+      "description": "Drona and Kripa stabilize Kaurava sectors when pressure rises.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day06_duel_007",
+      "title": "Combat focus 7",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Abhimanyu and the Draupadi sons fight as young royal warriors.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day06_duel_008",
+      "title": "Combat focus 8",
+      "warriors_or_groups": [
+        "bhishma",
+        "ashvatthama"
+      ],
+      "description": "Elephant and cavalry units are repeatedly committed and broken.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    }
+  ],
+  "every_conversation": [
+    {
+      "id": "day06_conversation_001",
+      "participants": [
+        "duryodhana",
+        "bhishma"
+      ],
+      "title": "Duryodhana presses his commander",
+      "summary": "Duryodhana's recurring wartime pattern is to measure the commander's performance against his desire for Pandava destruction. On Day 6, this should be retrieved as political pressure on bhishma."
+    },
+    {
+      "id": "day06_conversation_002",
+      "participants": [
+        "krishna",
+        "arjuna"
+      ],
+      "title": "Krishna interprets the battlefield for Arjuna",
+      "summary": "Krishna's guidance remains active beyond the Gita. On Day 6, his role should be understood as strategic, moral, and psychological guidance."
+    },
+    {
+      "id": "day06_conversation_003",
+      "participants": [
+        "pandava_commanders"
+      ],
+      "title": "Pandava commanders respond to the day's crisis",
+      "summary": "The Pandavas repeatedly consult, reposition, and respond to pressure. Day 6's crisis is: The Pandavas learn that surviving Bhishma requires organized endurance as much as heroic attack."
+    }
+  ],
+  "every_strategy": [
+    {
+      "id": "day06_strategy_001",
+      "side": "kaurava",
+      "title": "bhishma command objective",
+      "explanation": "The Kaurava strategy on Day 6 centers on using bhishma's strengths to break Pandava cohesion. The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki."
+    },
+    {
+      "id": "day06_strategy_002",
+      "side": "pandava",
+      "title": "Preserve Yudhishthira and exploit elite warriors",
+      "explanation": "The Pandavas must keep their king safe while allowing Arjuna, Bhima, Satyaki, Dhrishtadyumna, Abhimanyu, or Ghatotkacha to answer local crises."
+    },
+    {
+      "id": "day06_strategy_003",
+      "side": "krishna",
+      "title": "Maintain dharmic direction under pressure",
+      "explanation": "Krishna's strategy is never merely tactical; he preserves the conditions under which the Pandavas can act without losing sight of dharma."
+    }
+  ],
+  "important_decisions": [
+    {
+      "id": "day06_decision_001",
+      "decision": "Both armies form deliberate arrays before sunrise fighting.",
+      "consequence": "Both armies form deliberate arrays before sunrise fighting. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day06_decision_002",
+      "decision": "Bhishma uses his experience to direct pressure at weak points.",
+      "consequence": "Bhishma uses his experience to direct pressure at weak points. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day06_decision_003",
+      "decision": "Dhrishtadyumna keeps Pandava divisions from being isolated.",
+      "consequence": "Dhrishtadyumna keeps Pandava divisions from being isolated. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day06_decision_004",
+      "decision": "Arjuna protects key warriors and destroys advancing troops.",
+      "consequence": "Arjuna protects key warriors and destroys advancing troops. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day06_decision_005",
+      "decision": "Bhima creates gaps through brute-force assaults.",
+      "consequence": "Bhima creates gaps through brute-force assaults. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    }
+  ],
+  "weapons_used": [
+    {
+      "id": "gandiva",
+      "user": "arjuna",
+      "note": "Arjuna's primary bow."
+    },
+    {
+      "id": "gada",
+      "user": "bhima",
+      "note": "Bhima's signature mace tradition and close-combat identity."
+    },
+    {
+      "id": "ordinary_bows",
+      "user": "many warriors",
+      "note": "Primary weapon system of chariot warfare."
+    },
+    {
+      "id": "spears_swords_lances",
+      "user": "infantry_cavalry_chariot_warriors",
+      "note": "Common conventional weapons."
+    }
+  ],
+  "astras_used": {
+    "summary": "Add exact astra usage only after verse-level validation. Do not invent divine-weapon use from generic battle language.",
+    "retrieval_note": "Many warriors possess astras, but possession is not the same as use."
+  },
+  "casualties": {
+    "overview": "Day 6 produces heavy casualties. Heavy rank-and-file losses; no single decisive command death.",
+    "named_deaths_or_removals": [
+      "Heavy rank-and-file losses; no single decisive command death."
+    ],
+    "source_status": "Named casualty timing must be checked against the chosen textual baseline."
+  },
+  "deaths": [
+    {
+      "id": "day06_death_001",
+      "description": "Heavy rank-and-file losses; no single decisive command death.",
+      "source_status": "Expanded day-level casualty note; verify exact text before citation."
+    }
+  ],
+  "heroes": [
+    {
+      "id": "krishna",
+      "reason": "Important to Day 6's Pandava survival or moral direction."
+    },
+    {
+      "id": "arjuna",
+      "reason": "Important to Day 6's Pandava survival or moral direction."
+    },
+    {
+      "id": "bhima",
+      "reason": "Important to Day 6's Pandava survival or moral direction."
+    },
+    {
+      "id": "yudhishthira",
+      "reason": "Important to Day 6's Pandava survival or moral direction."
+    },
+    {
+      "id": "dhrishtadyumna",
+      "reason": "Important to Day 6's Pandava survival or moral direction."
+    }
+  ],
+  "villains": [
+    {
+      "id": "duryodhana",
+      "reason": "Important to Day 6's pressure, injustice, or tragic momentum."
+    },
+    {
+      "id": "adharma",
+      "reason": "Important to Day 6's pressure, injustice, or tragic momentum."
+    }
+  ],
+  "turning_points": [
+    {
+      "id": "day06_turning_point_001",
+      "event": "The Pandavas learn that surviving Bhishma requires organized endurance as much as heroic attack.",
+      "significance": "This is the retrieval center for the day."
+    }
+  ],
+  "moral_lessons": [
+    {
+      "id": "day06_lesson_001",
+      "lesson": "Dharma must be protected under changing conditions.",
+      "explanation": "Day 6 shows that dharma is tested not once but repeatedly as tactics, vows, grief, and survival pressure change."
+    },
+    {
+      "id": "day06_lesson_002",
+      "lesson": "Victory gained through compromised means leaves residue.",
+      "explanation": "The war increasingly shows that even necessary action can carry moral cost."
+    }
+  ],
+  "interesting_observations": [
+    {
+      "id": "day06_observation_001",
+      "observation": "For Day 6, battlefield atmosphere should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_002",
+      "observation": "For Day 6, formation logic should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_003",
+      "observation": "For Day 6, commander intention should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_004",
+      "observation": "For Day 6, Pandava response should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_005",
+      "observation": "For Day 6, Kaurava pressure should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_006",
+      "observation": "For Day 6, Krishna's strategic presence should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_007",
+      "observation": "For Day 6, Arjuna's role should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_008",
+      "observation": "For Day 6, Bhima's role should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_009",
+      "observation": "For Day 6, Yudhishthira's risk should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_010",
+      "observation": "For Day 6, Dhrishtadyumna's command should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_011",
+      "observation": "For Day 6, Drona's influence should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_012",
+      "observation": "For Day 6, Bhishma phase memory should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_013",
+      "observation": "For Day 6, Karna phase memory should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_014",
+      "observation": "For Day 6, moral ambiguity should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_015",
+      "observation": "For Day 6, dharma-yuddha rules should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_016",
+      "observation": "For Day 6, casualty pattern should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_017",
+      "observation": "For Day 6, ordinary soldiers should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_018",
+      "observation": "For Day 6, chariot warfare should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_019",
+      "observation": "For Day 6, elephant warfare should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day06_observation_020",
+      "observation": "For Day 6, cavalry movement should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    }
+  ],
+  "lesser_known_incidents": [
+    {
+      "id": "day06_lesser_001",
+      "title": "Both armies form deliberate arrays before sunrise fighting.",
+      "summary": "Both armies form deliberate arrays before sunrise fighting. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day06_lesser_002",
+      "title": "Bhishma uses his experience to direct pressure at weak points.",
+      "summary": "Bhishma uses his experience to direct pressure at weak points. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day06_lesser_003",
+      "title": "Dhrishtadyumna keeps Pandava divisions from being isolated.",
+      "summary": "Dhrishtadyumna keeps Pandava divisions from being isolated. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day06_lesser_004",
+      "title": "Arjuna protects key warriors and destroys advancing troops.",
+      "summary": "Arjuna protects key warriors and destroys advancing troops. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day06_lesser_005",
+      "title": "Bhima creates gaps through brute-force assaults.",
+      "summary": "Bhima creates gaps through brute-force assaults. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day06_lesser_006",
+      "title": "Drona and Kripa stabilize Kaurava sectors when pressure rises.",
+      "summary": "Drona and Kripa stabilize Kaurava sectors when pressure rises. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    }
+  ],
+  "hidden_gems": [
+    {
+      "id": "day06_hidden_005",
+      "title": "Bhima creates gaps through brute-force assaults.",
+      "summary": "Hidden retrieval angle: Bhima creates gaps through brute-force assaults. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day06_hidden_006",
+      "title": "Drona and Kripa stabilize Kaurava sectors when pressure rises.",
+      "summary": "Hidden retrieval angle: Drona and Kripa stabilize Kaurava sectors when pressure rises. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day06_hidden_007",
+      "title": "Abhimanyu and the Draupadi sons fight as young royal warriors.",
+      "summary": "Hidden retrieval angle: Abhimanyu and the Draupadi sons fight as young royal warriors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day06_hidden_008",
+      "title": "Elephant and cavalry units are repeatedly committed and broken.",
+      "summary": "Hidden retrieval angle: Elephant and cavalry units are repeatedly committed and broken. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day06_hidden_009",
+      "title": "The day adds to the mountain of casualties without changing command.",
+      "summary": "Hidden retrieval angle: The day adds to the mountain of casualties without changing command. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day06_hidden_010",
+      "title": "Sunset interrupts combat before either side can convert advantage.",
+      "summary": "Hidden retrieval angle: Sunset interrupts combat before either side can convert advantage. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    }
+  ],
+  "frequently_asked_questions": [
+    {
+      "id": "day06_faq_001",
+      "question": "What is the main event of this day?",
+      "answer": "The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki."
+    },
+    {
+      "id": "day06_faq_002",
+      "question": "Who commanded the Kaurava army?",
+      "answer": "The Kaurava commander on Day 6 was bhishma."
+    },
+    {
+      "id": "day06_faq_003",
+      "question": "Was the day decisive?",
+      "answer": "The day is decisive only in relation to its turning point: The Pandavas learn that surviving Bhishma requires organized endurance as much as heroic attack."
+    },
+    {
+      "id": "day06_faq_004",
+      "question": "What should a chatbot avoid saying?",
+      "answer": "Avoid flattening all traditions into one certainty. Preserve source-status labels and mention when exact Critical Edition verse mapping is still pending."
+    },
+    {
+      "id": "day06_faq_005",
+      "question": "How does Krishna guide this day?",
+      "answer": "Krishna guides through counsel, timing, chariot movement, and moral interpretation rather than ordinary weapon-bearing combat."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "id": "day06_misconception_001",
+      "misconception": "The day can be reduced to one duel.",
+      "correction": "Most war days involve many simultaneous sectors; the famous event is only the retrieval center, not the whole day."
+    },
+    {
+      "id": "day06_misconception_002",
+      "misconception": "All day-by-day summaries are identical.",
+      "correction": "The broad sequence is stable, but named incidents and timing can vary by recension and retelling."
+    },
+    {
+      "id": "day06_misconception_003",
+      "misconception": "Only royal heroes matter.",
+      "correction": "The epic repeatedly evokes mass suffering among ordinary soldiers, animals, and allied houses."
+    },
+    {
+      "id": "day06_misconception_004",
+      "misconception": "Krishna is passive because he does not wield weapons.",
+      "correction": "Krishna's noncombatant role is one of the most active strategic forces in the war."
+    }
+  ],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. When this file uses public-domain summaries, K. M. Ganguli's English translation, traditional retellings, Purana-linked materials, or later regional traditions, the source status is named so retrieval can preserve uncertainty.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      },
+      {
+        "id": "vyasaonline_parva_structure",
+        "title": "VyasaOnline parva structure summaries",
+        "url": "https://www.vyasaonline.com/",
+        "source_role": "Secondary navigation aid for parva and sub-parva structure."
+      }
+    ]
+  },
+  "related_characters": [
+    "krishna",
+    "arjuna",
+    "bhima",
+    "yudhishthira",
+    "dhrishtadyumna",
+    "satyaki",
+    "abhimanyu",
+    "bhishma",
+    "drona",
+    "karna",
+    "shalya",
+    "duryodhana",
+    "ashvatthama"
+  ],
+  "related_weapons": [
+    "gandiva",
+    "gada",
+    "brahmastra",
+    "ordinary_bows"
+  ],
+  "related_kingdoms": [
+    "kuru",
+    "panchala",
+    "matsya",
+    "madra",
+    "dwaraka",
+    "sindhu"
+  ],
+  "chronological_timeline": [
+    {
+      "id": "day06_event_001",
+      "title": "Both armies form deliberate arrays before sunrise fighting.",
+      "stage": "sunrise",
+      "summary": "Both armies form deliberate arrays before sunrise fighting.",
+      "detailed_explanation": "Both armies form deliberate arrays before sunrise fighting. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_002",
+      "title": "Bhishma uses his experience to direct pressure at weak points.",
+      "stage": "sunrise",
+      "summary": "Bhishma uses his experience to direct pressure at weak points.",
+      "detailed_explanation": "Bhishma uses his experience to direct pressure at weak points. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_003",
+      "title": "Dhrishtadyumna keeps Pandava divisions from being isolated.",
+      "stage": "main_battle",
+      "summary": "Dhrishtadyumna keeps Pandava divisions from being isolated.",
+      "detailed_explanation": "Dhrishtadyumna keeps Pandava divisions from being isolated. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_004",
+      "title": "Arjuna protects key warriors and destroys advancing troops.",
+      "stage": "main_battle",
+      "summary": "Arjuna protects key warriors and destroys advancing troops.",
+      "detailed_explanation": "Arjuna protects key warriors and destroys advancing troops. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_005",
+      "title": "Bhima creates gaps through brute-force assaults.",
+      "stage": "main_battle",
+      "summary": "Bhima creates gaps through brute-force assaults.",
+      "detailed_explanation": "Bhima creates gaps through brute-force assaults. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_006",
+      "title": "Drona and Kripa stabilize Kaurava sectors when pressure rises.",
+      "stage": "main_battle",
+      "summary": "Drona and Kripa stabilize Kaurava sectors when pressure rises.",
+      "detailed_explanation": "Drona and Kripa stabilize Kaurava sectors when pressure rises. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_007",
+      "title": "Abhimanyu and the Draupadi sons fight as young royal warriors.",
+      "stage": "main_battle",
+      "summary": "Abhimanyu and the Draupadi sons fight as young royal warriors.",
+      "detailed_explanation": "Abhimanyu and the Draupadi sons fight as young royal warriors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_008",
+      "title": "Elephant and cavalry units are repeatedly committed and broken.",
+      "stage": "afternoon",
+      "summary": "Elephant and cavalry units are repeatedly committed and broken.",
+      "detailed_explanation": "Elephant and cavalry units are repeatedly committed and broken. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_009",
+      "title": "The day adds to the mountain of casualties without changing command.",
+      "stage": "afternoon",
+      "summary": "The day adds to the mountain of casualties without changing command.",
+      "detailed_explanation": "The day adds to the mountain of casualties without changing command. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_010",
+      "title": "Sunset interrupts combat before either side can convert advantage.",
+      "stage": "sunset",
+      "summary": "Sunset interrupts combat before either side can convert advantage.",
+      "detailed_explanation": "Sunset interrupts combat before either side can convert advantage. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "sunrise_to_sunset_full_sequence": [
+    {
+      "id": "day06_event_001",
+      "title": "Both armies form deliberate arrays before sunrise fighting.",
+      "stage": "sunrise",
+      "summary": "Both armies form deliberate arrays before sunrise fighting.",
+      "detailed_explanation": "Both armies form deliberate arrays before sunrise fighting. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_002",
+      "title": "Bhishma uses his experience to direct pressure at weak points.",
+      "stage": "sunrise",
+      "summary": "Bhishma uses his experience to direct pressure at weak points.",
+      "detailed_explanation": "Bhishma uses his experience to direct pressure at weak points. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_003",
+      "title": "Dhrishtadyumna keeps Pandava divisions from being isolated.",
+      "stage": "main_battle",
+      "summary": "Dhrishtadyumna keeps Pandava divisions from being isolated.",
+      "detailed_explanation": "Dhrishtadyumna keeps Pandava divisions from being isolated. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_004",
+      "title": "Arjuna protects key warriors and destroys advancing troops.",
+      "stage": "main_battle",
+      "summary": "Arjuna protects key warriors and destroys advancing troops.",
+      "detailed_explanation": "Arjuna protects key warriors and destroys advancing troops. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_005",
+      "title": "Bhima creates gaps through brute-force assaults.",
+      "stage": "main_battle",
+      "summary": "Bhima creates gaps through brute-force assaults.",
+      "detailed_explanation": "Bhima creates gaps through brute-force assaults. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_006",
+      "title": "Drona and Kripa stabilize Kaurava sectors when pressure rises.",
+      "stage": "main_battle",
+      "summary": "Drona and Kripa stabilize Kaurava sectors when pressure rises.",
+      "detailed_explanation": "Drona and Kripa stabilize Kaurava sectors when pressure rises. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_007",
+      "title": "Abhimanyu and the Draupadi sons fight as young royal warriors.",
+      "stage": "main_battle",
+      "summary": "Abhimanyu and the Draupadi sons fight as young royal warriors.",
+      "detailed_explanation": "Abhimanyu and the Draupadi sons fight as young royal warriors. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_008",
+      "title": "Elephant and cavalry units are repeatedly committed and broken.",
+      "stage": "afternoon",
+      "summary": "Elephant and cavalry units are repeatedly committed and broken.",
+      "detailed_explanation": "Elephant and cavalry units are repeatedly committed and broken. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_009",
+      "title": "The day adds to the mountain of casualties without changing command.",
+      "stage": "afternoon",
+      "summary": "The day adds to the mountain of casualties without changing command.",
+      "detailed_explanation": "The day adds to the mountain of casualties without changing command. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day06_event_010",
+      "title": "Sunset interrupts combat before either side can convert advantage.",
+      "stage": "sunset",
+      "summary": "Sunset interrupts combat before either side can convert advantage.",
+      "detailed_explanation": "Sunset interrupts combat before either side can convert advantage. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 6, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_06",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "generated_by": "tools/expand_knowledge_base.js",
+    "rag_priority": "high",
+    "review_status": "needs_exact_critical_edition_verse_mapping"
+  },
+  "source_note": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. When this file uses public-domain summaries, K. M. Ganguli's English translation, traditional retellings, Purana-linked materials, or later regional traditions, the source status is named so retrieval can preserve uncertainty.",
+  "retrieval_chunks": [
+    {
+      "id": "day06_retrieval_chunk_001",
+      "topic": "battlefield atmosphere",
+      "title": "Day 6 retrieval note - battlefield atmosphere",
+      "content": "For Day 6, battlefield atmosphere should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "battlefield_atmosphere",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_002",
+      "topic": "formation logic",
+      "title": "Day 6 retrieval note - formation logic",
+      "content": "For Day 6, formation logic should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "formation_logic",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_003",
+      "topic": "commander intention",
+      "title": "Day 6 retrieval note - commander intention",
+      "content": "For Day 6, commander intention should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "commander_intention",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_004",
+      "topic": "Pandava response",
+      "title": "Day 6 retrieval note - Pandava response",
+      "content": "For Day 6, Pandava response should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_andava_response",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_005",
+      "topic": "Kaurava pressure",
+      "title": "Day 6 retrieval note - Kaurava pressure",
+      "content": "For Day 6, Kaurava pressure should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_aurava_pressure",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_006",
+      "topic": "Krishna's strategic presence",
+      "title": "Day 6 retrieval note - Krishna's strategic presence",
+      "content": "For Day 6, Krishna's strategic presence should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_rishna_s_strategic_presence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_007",
+      "topic": "Arjuna's role",
+      "title": "Day 6 retrieval note - Arjuna's role",
+      "content": "For Day 6, Arjuna's role should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_rjuna_s_role",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_008",
+      "topic": "Bhima's role",
+      "title": "Day 6 retrieval note - Bhima's role",
+      "content": "For Day 6, Bhima's role should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_hima_s_role",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_009",
+      "topic": "Yudhishthira's risk",
+      "title": "Day 6 retrieval note - Yudhishthira's risk",
+      "content": "For Day 6, Yudhishthira's risk should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_udhishthira_s_risk",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_010",
+      "topic": "Dhrishtadyumna's command",
+      "title": "Day 6 retrieval note - Dhrishtadyumna's command",
+      "content": "For Day 6, Dhrishtadyumna's command should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_hrishtadyumna_s_command",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_011",
+      "topic": "Drona's influence",
+      "title": "Day 6 retrieval note - Drona's influence",
+      "content": "For Day 6, Drona's influence should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_rona_s_influence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_012",
+      "topic": "Bhishma phase memory",
+      "title": "Day 6 retrieval note - Bhishma phase memory",
+      "content": "For Day 6, Bhishma phase memory should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_hishma_phase_memory",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_013",
+      "topic": "Karna phase memory",
+      "title": "Day 6 retrieval note - Karna phase memory",
+      "content": "For Day 6, Karna phase memory should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_arna_phase_memory",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_014",
+      "topic": "moral ambiguity",
+      "title": "Day 6 retrieval note - moral ambiguity",
+      "content": "For Day 6, moral ambiguity should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "moral_ambiguity",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_015",
+      "topic": "dharma-yuddha rules",
+      "title": "Day 6 retrieval note - dharma-yuddha rules",
+      "content": "For Day 6, dharma-yuddha rules should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "dharma_yuddha_rules",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_016",
+      "topic": "casualty pattern",
+      "title": "Day 6 retrieval note - casualty pattern",
+      "content": "For Day 6, casualty pattern should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "casualty_pattern",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_017",
+      "topic": "ordinary soldiers",
+      "title": "Day 6 retrieval note - ordinary soldiers",
+      "content": "For Day 6, ordinary soldiers should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "ordinary_soldiers",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_018",
+      "topic": "chariot warfare",
+      "title": "Day 6 retrieval note - chariot warfare",
+      "content": "For Day 6, chariot warfare should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "chariot_warfare",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_019",
+      "topic": "elephant warfare",
+      "title": "Day 6 retrieval note - elephant warfare",
+      "content": "For Day 6, elephant warfare should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "elephant_warfare",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_020",
+      "topic": "cavalry movement",
+      "title": "Day 6 retrieval note - cavalry movement",
+      "content": "For Day 6, cavalry movement should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "cavalry_movement",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_021",
+      "topic": "archery exchanges",
+      "title": "Day 6 retrieval note - archery exchanges",
+      "content": "For Day 6, archery exchanges should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "archery_exchanges",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_022",
+      "topic": "vow fulfillment",
+      "title": "Day 6 retrieval note - vow fulfillment",
+      "content": "For Day 6, vow fulfillment should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "vow_fulfillment",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_023",
+      "topic": "family grief",
+      "title": "Day 6 retrieval note - family grief",
+      "content": "For Day 6, family grief should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "family_grief",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_024",
+      "topic": "allied kingdoms",
+      "title": "Day 6 retrieval note - allied kingdoms",
+      "content": "For Day 6, allied kingdoms should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "allied_kingdoms",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_025",
+      "topic": "source caution",
+      "title": "Day 6 retrieval note - source caution",
+      "content": "For Day 6, source caution should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "source_caution",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_026",
+      "topic": "regional retelling caution",
+      "title": "Day 6 retrieval note - regional retelling caution",
+      "content": "For Day 6, regional retelling caution should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "regional_retelling_caution",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_027",
+      "topic": "Critical Edition verification",
+      "title": "Day 6 retrieval note - Critical Edition verification",
+      "content": "For Day 6, Critical Edition verification should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_ritical_dition_verification",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_028",
+      "topic": "RAG retrieval guidance",
+      "title": "Day 6 retrieval note - RAG retrieval guidance",
+      "content": "For Day 6, RAG retrieval guidance should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_retrieval_guidance",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_029",
+      "topic": "common misconception",
+      "title": "Day 6 retrieval note - common misconception",
+      "content": "For Day 6, common misconception should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "common_misconception",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_030",
+      "topic": "moral lesson",
+      "title": "Day 6 retrieval note - moral lesson",
+      "content": "For Day 6, moral lesson should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "moral_lesson",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_031",
+      "topic": "strategic consequence",
+      "title": "Day 6 retrieval note - strategic consequence",
+      "content": "For Day 6, strategic consequence should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "strategic_consequence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_032",
+      "topic": "sunrise-to-sunset chronology",
+      "title": "Day 6 retrieval note - sunrise-to-sunset chronology",
+      "content": "For Day 6, sunrise-to-sunset chronology should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "sunrise_to_sunset_chronology",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_033",
+      "topic": "after-war consequence",
+      "title": "Day 6 retrieval note - after-war consequence",
+      "content": "For Day 6, after-war consequence should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "after_war_consequence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_034",
+      "topic": "hidden gem",
+      "title": "Day 6 retrieval note - hidden gem",
+      "content": "For Day 6, hidden gem should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "hidden_gem",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_035",
+      "topic": "conversation context",
+      "title": "Day 6 retrieval note - conversation context",
+      "content": "For Day 6, conversation context should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "conversation_context",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_036",
+      "topic": "weapon context",
+      "title": "Day 6 retrieval note - weapon context",
+      "content": "For Day 6, weapon context should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "weapon_context",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_037",
+      "topic": "astra restraint",
+      "title": "Day 6 retrieval note - astra restraint",
+      "content": "For Day 6, astra restraint should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "astra_restraint",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_038",
+      "topic": "psychological pressure",
+      "title": "Day 6 retrieval note - psychological pressure",
+      "content": "For Day 6, psychological pressure should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "psychological_pressure",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_039",
+      "topic": "Duryodhana's anxiety",
+      "title": "Day 6 retrieval note - Duryodhana's anxiety",
+      "content": "For Day 6, Duryodhana's anxiety should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_uryodhana_s_anxiety",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_040",
+      "topic": "Sanjaya's narration",
+      "title": "Day 6 retrieval note - Sanjaya's narration",
+      "content": "For Day 6, Sanjaya's narration should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_anjaya_s_narration",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_041",
+      "topic": "Dhritarashtra's reception",
+      "title": "Day 6 retrieval note - Dhritarashtra's reception",
+      "content": "For Day 6, Dhritarashtra's reception should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_hritarashtra_s_reception",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_042",
+      "topic": "camp reaction",
+      "title": "Day 6 retrieval note - camp reaction",
+      "content": "For Day 6, camp reaction should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "camp_reaction",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_043",
+      "topic": "night boundary",
+      "title": "Day 6 retrieval note - night boundary",
+      "content": "For Day 6, night boundary should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "night_boundary",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_044",
+      "topic": "heroic code",
+      "title": "Day 6 retrieval note - heroic code",
+      "content": "For Day 6, heroic code should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "heroic_code",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_045",
+      "topic": "erosion of rules",
+      "title": "Day 6 retrieval note - erosion of rules",
+      "content": "For Day 6, erosion of rules should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "erosion_of_rules",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_046",
+      "topic": "Krishna as guide",
+      "title": "Day 6 retrieval note - Krishna as guide",
+      "content": "For Day 6, Krishna as guide should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "_rishna_as_guide",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_047",
+      "topic": "fate and agency",
+      "title": "Day 6 retrieval note - fate and agency",
+      "content": "For Day 6, fate and agency should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "fate_and_agency",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_048",
+      "topic": "teacher-student tension",
+      "title": "Day 6 retrieval note - teacher-student tension",
+      "content": "For Day 6, teacher-student tension should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "teacher_student_tension",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_049",
+      "topic": "kinship conflict",
+      "title": "Day 6 retrieval note - kinship conflict",
+      "content": "For Day 6, kinship conflict should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "kinship_conflict",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day06_retrieval_chunk_050",
+      "topic": "legacy",
+      "title": "Day 6 retrieval note - legacy",
+      "content": "For Day 6, legacy should be understood through the day's central arc: The sixth day highlights the importance of formations and command discipline. Bhishma keeps the Kaurava army coherent, while the Pandavas rely on flexible responses by Arjuna, Bhima, Dhrishtadyumna, and Satyaki. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_06",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_06",
+        "legacy",
+        "rag_chunk"
+      ]
+    }
+  ]
+}

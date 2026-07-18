@@ -1,0 +1,17 @@
+{
+  "id": "arjuna_karna",
+  "file_type": "relationship",
+  "title": "arjuna - karna",
+  "summary": "Seed relationship file. Expand with emotional history, political obligations, war consequences, source differences, and cross references.",
+  "characters": [
+    "arjuna",
+    "karna"
+  ],
+  "relationship_type": "to_be_classified",
+  "before_war": "To be expanded.",
+  "during_war": "To be expanded.",
+  "after_war": "To be expanded.",
+  "references": {
+    "primary_text_policy": "Critical Edition preferred; preserve source labels for traditional, regional, Purana-linked, and later commentary material."
+  }
+}

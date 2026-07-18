@@ -1,0 +1,79 @@
+{
+  "id": "duryodhana",
+  "file_type": "character",
+  "name": "Duryodhana",
+  "source_policy": "The knowledge base treats the Bhandarkar Oriental Research Institute Critical Edition as the preferred textual baseline whenever a detail can be verified against it. Where this seed data relies on the K. M. Ganguli English translation of the vulgate text or traditional retellings, that status is named explicitly so the RAG layer can avoid presenting later material as universally accepted.",
+  "birth": "To be expanded.",
+  "parents": [
+    "dhritarashtra",
+    "gandhari"
+  ],
+  "children": [],
+  "kingdom": "hastinapura",
+  "relationships": [],
+  "teachers": [
+    "drona",
+    "balarama"
+  ],
+  "students": [],
+  "friends": [
+    "karna",
+    "shakuni",
+    "duhshasana"
+  ],
+  "enemies": [
+    "bhima",
+    "arjuna",
+    "yudhishthira"
+  ],
+  "weapons": [
+    "gada"
+  ],
+  "astras": [],
+  "skills": [
+    "mace fighting",
+    "politics",
+    "coalition building"
+  ],
+  "strengths": [],
+  "weaknesses": [
+    "envy",
+    "inability to return the Pandavas' rightful share",
+    "dependence on flattery and grievance"
+  ],
+  "promises": [],
+  "vows": [],
+  "major_life_events": [],
+  "role_before_war": "To be expanded.",
+  "role_during_war": "Political leader of the Kauravas; fights throughout and falls to Bhima on Day 18.",
+  "role_after_war": "To be expanded.",
+  "death": "To be expanded.",
+  "legacy": "To be expanded.",
+  "quotes": [],
+  "interesting_facts": [],
+  "hidden_gems": [],
+  "common_misconceptions": [],
+  "frequently_asked_questions": [],
+  "timeline": [],
+  "cross_references": [
+    "days/day01.json",
+    "days/day18.json"
+  ],
+  "references": {
+    "primary_text_policy": "The knowledge base treats the Bhandarkar Oriental Research Institute Critical Edition as the preferred textual baseline whenever a detail can be verified against it. Where this seed data relies on the K. M. Ganguli English translation of the vulgate text or traditional retellings, that status is named explicitly so the RAG layer can avoid presenting later material as universally accepted.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "use": "Preferred source for final verification of Sanskrit chapter and verse references."
+      },
+      {
+        "id": "km_ganguli_bhishma_parva",
+        "title": "Kisari Mohan Ganguli English translation, Bhishma Parva",
+        "url": "https://sacred-texts.com/hin/m06/index.htm",
+        "use": "Public-domain English reference used for sequence checking and broad battle narration."
+      }
+    ],
+    "caution": "This file is designed as an expandable RAG artifact. Entries marked traditional, regional, Purana, or later commentary should be retrieved with their source status and not flattened into the Critical Edition baseline."
+  }
+}

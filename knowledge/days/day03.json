@@ -1,0 +1,1894 @@
+{
+  "id": "day_03",
+  "file_type": "war_day",
+  "day_number": 3,
+  "title": "Day 3 - Bhishma's Fury and Krishna's Vow Is Tested",
+  "completion_status": "expanded_rag_foundation_needs_verse_level_enrichment",
+  "overview": {
+    "summary": "Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness.",
+    "result": "Krishna's anger forces Arjuna to confront the danger of reverential hesitation.",
+    "strategic_meaning": "Day 3 belongs to the bhishma command phase and should be read as part of the war's cumulative escalation.",
+    "source_caution": "Exact adhyaya and verse references must be added from a verified Critical Edition or trusted Sanskrit edition before using this as a citation-grade scholarly file."
+  },
+  "battlefield_atmosphere": {
+    "description": "The day is hot with frustration: Duryodhana wants more destruction, Bhishma gives it, Krishna sees Arjuna holding back, and Arjuna is torn between reverence and duty.",
+    "sensory_details": [
+      "Dust raised by chariots, horses, elephants, and infantry.",
+      "Conches, drums, bowstrings, shouted names, and commanders' signals.",
+      "Broken standards, wounded animals, shattered chariots, and exhausted warriors.",
+      "The emotional pressure of kinship, vows, and public reputation."
+    ],
+    "emotional_climate": "The day is hot with frustration: Duryodhana wants more destruction, Bhishma gives it, Krishna sees Arjuna holding back, and Arjuna is torn between reverence and duty."
+  },
+  "sunrise_events": [
+    {
+      "id": "day03_event_001",
+      "title": "Bhishma drives fiercely into the Pandava ranks.",
+      "stage": "sunrise",
+      "summary": "Bhishma drives fiercely into the Pandava ranks.",
+      "detailed_explanation": "Bhishma drives fiercely into the Pandava ranks. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_002",
+      "title": "Duryodhana's confidence rises when Bhishma's pressure grows.",
+      "stage": "sunrise",
+      "summary": "Duryodhana's confidence rises when Bhishma's pressure grows.",
+      "detailed_explanation": "Duryodhana's confidence rises when Bhishma's pressure grows. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "army_formations": {
+    "kaurava": {
+      "commander": "bhishma",
+      "description": "Large opposing arrays under Bhishma and Dhrishtadyumna; exact names vary by recension and must be verse-checked.",
+      "source_status": "Formation labels require verse-level validation."
+    },
+    "pandava": {
+      "commander": "dhrishtadyumna",
+      "description": "Pandava counter-formation organized around protecting Yudhishthira, enabling Arjuna and Bhima, and answering the day's main Kaurava threat.",
+      "source_status": "Formation labels require verse-level validation."
+    }
+  },
+  "major_commanders": {
+    "kaurava": [
+      "bhishma",
+      "duryodhana",
+      "kripa",
+      "ashvatthama",
+      "karna",
+      "shalya"
+    ],
+    "pandava": [
+      "dhrishtadyumna",
+      "yudhishthira",
+      "arjuna",
+      "bhima",
+      "satyaki",
+      "krishna_noncombatant"
+    ]
+  },
+  "important_warriors": {
+    "kaurava_side": [
+      "bhishma",
+      "drona",
+      "karna",
+      "kripa",
+      "ashvatthama",
+      "shalya",
+      "duryodhana",
+      "jayadratha",
+      "shakuni"
+    ],
+    "pandava_side": [
+      "krishna",
+      "arjuna",
+      "bhima",
+      "yudhishthira",
+      "nakula",
+      "sahadeva",
+      "dhrishtadyumna",
+      "satyaki",
+      "abhimanyu",
+      "shikhandi",
+      "ghatotkacha"
+    ]
+  },
+  "every_important_duel": [
+    {
+      "id": "day03_duel_001",
+      "title": "Combat focus 1",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Bhishma drives fiercely into the Pandava ranks.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day03_duel_002",
+      "title": "Combat focus 2",
+      "warriors_or_groups": [
+        "arjuna",
+        "abhimanyu"
+      ],
+      "description": "Duryodhana's confidence rises when Bhishma's pressure grows.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day03_duel_003",
+      "title": "Combat focus 3",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Arjuna resists Bhishma but still shows reluctance rooted in reverence.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day03_duel_004",
+      "title": "Combat focus 4",
+      "warriors_or_groups": [
+        "yudhishthira",
+        "drona"
+      ],
+      "description": "Krishna rebukes Arjuna's softness toward the grandsire.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day03_duel_005",
+      "title": "Combat focus 5",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Bhishma welcomes the idea of death at Krishna's hands in devotional retellings of the episode.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day03_duel_006",
+      "title": "Combat focus 6",
+      "warriors_or_groups": [
+        "satyaki",
+        "shalya"
+      ],
+      "description": "Krishna leaps down or moves forward as though to break his noncombatant vow.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day03_duel_007",
+      "title": "Combat focus 7",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Arjuna restrains Krishna and renews his commitment to fight.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day03_duel_008",
+      "title": "Combat focus 8",
+      "warriors_or_groups": [
+        "bhishma",
+        "ashvatthama"
+      ],
+      "description": "Bhima maintains pressure elsewhere against Kaurava troops.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    }
+  ],
+  "every_conversation": [
+    {
+      "id": "day03_conversation_001",
+      "participants": [
+        "duryodhana",
+        "bhishma"
+      ],
+      "title": "Duryodhana presses his commander",
+      "summary": "Duryodhana's recurring wartime pattern is to measure the commander's performance against his desire for Pandava destruction. On Day 3, this should be retrieved as political pressure on bhishma."
+    },
+    {
+      "id": "day03_conversation_002",
+      "participants": [
+        "krishna",
+        "arjuna"
+      ],
+      "title": "Krishna interprets the battlefield for Arjuna",
+      "summary": "Krishna's guidance remains active beyond the Gita. On Day 3, his role should be understood as strategic, moral, and psychological guidance."
+    },
+    {
+      "id": "day03_conversation_003",
+      "participants": [
+        "pandava_commanders"
+      ],
+      "title": "Pandava commanders respond to the day's crisis",
+      "summary": "The Pandavas repeatedly consult, reposition, and respond to pressure. Day 3's crisis is: Krishna's anger forces Arjuna to confront the danger of reverential hesitation."
+    }
+  ],
+  "every_strategy": [
+    {
+      "id": "day03_strategy_001",
+      "side": "kaurava",
+      "title": "bhishma command objective",
+      "explanation": "The Kaurava strategy on Day 3 centers on using bhishma's strengths to break Pandava cohesion. Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness."
+    },
+    {
+      "id": "day03_strategy_002",
+      "side": "pandava",
+      "title": "Preserve Yudhishthira and exploit elite warriors",
+      "explanation": "The Pandavas must keep their king safe while allowing Arjuna, Bhima, Satyaki, Dhrishtadyumna, Abhimanyu, or Ghatotkacha to answer local crises."
+    },
+    {
+      "id": "day03_strategy_003",
+      "side": "krishna",
+      "title": "Maintain dharmic direction under pressure",
+      "explanation": "Krishna's strategy is never merely tactical; he preserves the conditions under which the Pandavas can act without losing sight of dharma."
+    }
+  ],
+  "important_decisions": [
+    {
+      "id": "day03_decision_001",
+      "decision": "Bhishma drives fiercely into the Pandava ranks.",
+      "consequence": "Bhishma drives fiercely into the Pandava ranks. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day03_decision_002",
+      "decision": "Duryodhana's confidence rises when Bhishma's pressure grows.",
+      "consequence": "Duryodhana's confidence rises when Bhishma's pressure grows. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day03_decision_003",
+      "decision": "Arjuna resists Bhishma but still shows reluctance rooted in reverence.",
+      "consequence": "Arjuna resists Bhishma but still shows reluctance rooted in reverence. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day03_decision_004",
+      "decision": "Krishna rebukes Arjuna's softness toward the grandsire.",
+      "consequence": "Krishna rebukes Arjuna's softness toward the grandsire. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day03_decision_005",
+      "decision": "Bhishma welcomes the idea of death at Krishna's hands in devotional ret...",
+      "consequence": "Bhishma welcomes the idea of death at Krishna's hands in devotional retellings of the episode. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    }
+  ],
+  "weapons_used": [
+    {
+      "id": "gandiva",
+      "user": "arjuna",
+      "note": "Arjuna's primary bow."
+    },
+    {
+      "id": "gada",
+      "user": "bhima",
+      "note": "Bhima's signature mace tradition and close-combat identity."
+    },
+    {
+      "id": "ordinary_bows",
+      "user": "many warriors",
+      "note": "Primary weapon system of chariot warfare."
+    },
+    {
+      "id": "spears_swords_lances",
+      "user": "infantry_cavalry_chariot_warriors",
+      "note": "Common conventional weapons."
+    }
+  ],
+  "astras_used": {
+    "summary": "Add exact astra usage only after verse-level validation. Do not invent divine-weapon use from generic battle language.",
+    "retrieval_note": "Many warriors possess astras, but possession is not the same as use."
+  },
+  "casualties": {
+    "overview": "Day 3 produces heavy casualties. Heavy ordinary casualties; no single senior commander falls.",
+    "named_deaths_or_removals": [
+      "Heavy ordinary casualties; no single senior commander falls."
+    ],
+    "source_status": "Named casualty timing must be checked against the chosen textual baseline."
+  },
+  "deaths": [
+    {
+      "id": "day03_death_001",
+      "description": "Heavy ordinary casualties; no single senior commander falls.",
+      "source_status": "Expanded day-level casualty note; verify exact text before citation."
+    }
+  ],
+  "heroes": [
+    {
+      "id": "krishna",
+      "reason": "Important to Day 3's Pandava survival or moral direction."
+    },
+    {
+      "id": "arjuna",
+      "reason": "Important to Day 3's Pandava survival or moral direction."
+    },
+    {
+      "id": "bhima",
+      "reason": "Important to Day 3's Pandava survival or moral direction."
+    },
+    {
+      "id": "yudhishthira",
+      "reason": "Important to Day 3's Pandava survival or moral direction."
+    },
+    {
+      "id": "dhrishtadyumna",
+      "reason": "Important to Day 3's Pandava survival or moral direction."
+    }
+  ],
+  "villains": [
+    {
+      "id": "duryodhana",
+      "reason": "Important to Day 3's pressure, injustice, or tragic momentum."
+    },
+    {
+      "id": "adharma",
+      "reason": "Important to Day 3's pressure, injustice, or tragic momentum."
+    }
+  ],
+  "turning_points": [
+    {
+      "id": "day03_turning_point_001",
+      "event": "Krishna's anger forces Arjuna to confront the danger of reverential hesitation.",
+      "significance": "This is the retrieval center for the day."
+    }
+  ],
+  "moral_lessons": [
+    {
+      "id": "day03_lesson_001",
+      "lesson": "Dharma must be protected under changing conditions.",
+      "explanation": "Day 3 shows that dharma is tested not once but repeatedly as tactics, vows, grief, and survival pressure change."
+    },
+    {
+      "id": "day03_lesson_002",
+      "lesson": "Victory gained through compromised means leaves residue.",
+      "explanation": "The war increasingly shows that even necessary action can carry moral cost."
+    }
+  ],
+  "interesting_observations": [
+    {
+      "id": "day03_observation_001",
+      "observation": "For Day 3, battlefield atmosphere should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_002",
+      "observation": "For Day 3, formation logic should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_003",
+      "observation": "For Day 3, commander intention should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_004",
+      "observation": "For Day 3, Pandava response should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_005",
+      "observation": "For Day 3, Kaurava pressure should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_006",
+      "observation": "For Day 3, Krishna's strategic presence should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_007",
+      "observation": "For Day 3, Arjuna's role should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_008",
+      "observation": "For Day 3, Bhima's role should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_009",
+      "observation": "For Day 3, Yudhishthira's risk should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_010",
+      "observation": "For Day 3, Dhrishtadyumna's command should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_011",
+      "observation": "For Day 3, Drona's influence should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_012",
+      "observation": "For Day 3, Bhishma phase memory should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_013",
+      "observation": "For Day 3, Karna phase memory should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_014",
+      "observation": "For Day 3, moral ambiguity should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_015",
+      "observation": "For Day 3, dharma-yuddha rules should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_016",
+      "observation": "For Day 3, casualty pattern should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_017",
+      "observation": "For Day 3, ordinary soldiers should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_018",
+      "observation": "For Day 3, chariot warfare should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_019",
+      "observation": "For Day 3, elephant warfare should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day03_observation_020",
+      "observation": "For Day 3, cavalry movement should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    }
+  ],
+  "lesser_known_incidents": [
+    {
+      "id": "day03_lesser_001",
+      "title": "Bhishma drives fiercely into the Pandava ranks.",
+      "summary": "Bhishma drives fiercely into the Pandava ranks. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day03_lesser_002",
+      "title": "Duryodhana's confidence rises when Bhishma's pressure grows.",
+      "summary": "Duryodhana's confidence rises when Bhishma's pressure grows. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day03_lesser_003",
+      "title": "Arjuna resists Bhishma but still shows reluctance rooted in reverence.",
+      "summary": "Arjuna resists Bhishma but still shows reluctance rooted in reverence. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day03_lesser_004",
+      "title": "Krishna rebukes Arjuna's softness toward the grandsire.",
+      "summary": "Krishna rebukes Arjuna's softness toward the grandsire. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day03_lesser_005",
+      "title": "Bhishma welcomes the idea of death at Krishna's hands in devotional ret...",
+      "summary": "Bhishma welcomes the idea of death at Krishna's hands in devotional retellings of the episode. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day03_lesser_006",
+      "title": "Krishna leaps down or moves forward as though to break his noncombatant...",
+      "summary": "Krishna leaps down or moves forward as though to break his noncombatant vow. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    }
+  ],
+  "hidden_gems": [
+    {
+      "id": "day03_hidden_005",
+      "title": "Bhishma welcomes the idea of death at Krishna's hands in devotional ret...",
+      "summary": "Hidden retrieval angle: Bhishma welcomes the idea of death at Krishna's hands in devotional retellings of the episode. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day03_hidden_006",
+      "title": "Krishna leaps down or moves forward as though to break his noncombatant...",
+      "summary": "Hidden retrieval angle: Krishna leaps down or moves forward as though to break his noncombatant vow. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day03_hidden_007",
+      "title": "Arjuna restrains Krishna and renews his commitment to fight.",
+      "summary": "Hidden retrieval angle: Arjuna restrains Krishna and renews his commitment to fight. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day03_hidden_008",
+      "title": "Bhima maintains pressure elsewhere against Kaurava troops.",
+      "summary": "Hidden retrieval angle: Bhima maintains pressure elsewhere against Kaurava troops. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day03_hidden_009",
+      "title": "The Pandava army survives but sees that sentiment toward Bhishma is cos...",
+      "summary": "Hidden retrieval angle: The Pandava army survives but sees that sentiment toward Bhishma is costly. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day03_hidden_010",
+      "title": "The day strengthens the need for a special strategy against Bhishma.",
+      "summary": "Hidden retrieval angle: The day strengthens the need for a special strategy against Bhishma. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    }
+  ],
+  "frequently_asked_questions": [
+    {
+      "id": "day03_faq_001",
+      "question": "What is the main event of this day?",
+      "answer": "Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness."
+    },
+    {
+      "id": "day03_faq_002",
+      "question": "Who commanded the Kaurava army?",
+      "answer": "The Kaurava commander on Day 3 was bhishma."
+    },
+    {
+      "id": "day03_faq_003",
+      "question": "Was the day decisive?",
+      "answer": "The day is decisive only in relation to its turning point: Krishna's anger forces Arjuna to confront the danger of reverential hesitation."
+    },
+    {
+      "id": "day03_faq_004",
+      "question": "What should a chatbot avoid saying?",
+      "answer": "Avoid flattening all traditions into one certainty. Preserve source-status labels and mention when exact Critical Edition verse mapping is still pending."
+    },
+    {
+      "id": "day03_faq_005",
+      "question": "How does Krishna guide this day?",
+      "answer": "Krishna guides through counsel, timing, chariot movement, and moral interpretation rather than ordinary weapon-bearing combat."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "id": "day03_misconception_001",
+      "misconception": "The day can be reduced to one duel.",
+      "correction": "Most war days involve many simultaneous sectors; the famous event is only the retrieval center, not the whole day."
+    },
+    {
+      "id": "day03_misconception_002",
+      "misconception": "All day-by-day summaries are identical.",
+      "correction": "The broad sequence is stable, but named incidents and timing can vary by recension and retelling."
+    },
+    {
+      "id": "day03_misconception_003",
+      "misconception": "Only royal heroes matter.",
+      "correction": "The epic repeatedly evokes mass suffering among ordinary soldiers, animals, and allied houses."
+    },
+    {
+      "id": "day03_misconception_004",
+      "misconception": "Krishna is passive because he does not wield weapons.",
+      "correction": "Krishna's noncombatant role is one of the most active strategic forces in the war."
+    }
+  ],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. When this file uses public-domain summaries, K. M. Ganguli's English translation, traditional retellings, Purana-linked materials, or later regional traditions, the source status is named so retrieval can preserve uncertainty.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      },
+      {
+        "id": "vyasaonline_parva_structure",
+        "title": "VyasaOnline parva structure summaries",
+        "url": "https://www.vyasaonline.com/",
+        "source_role": "Secondary navigation aid for parva and sub-parva structure."
+      }
+    ]
+  },
+  "related_characters": [
+    "krishna",
+    "arjuna",
+    "bhima",
+    "yudhishthira",
+    "dhrishtadyumna",
+    "satyaki",
+    "abhimanyu",
+    "bhishma",
+    "drona",
+    "karna",
+    "shalya",
+    "duryodhana",
+    "ashvatthama"
+  ],
+  "related_weapons": [
+    "gandiva",
+    "gada",
+    "brahmastra",
+    "ordinary_bows"
+  ],
+  "related_kingdoms": [
+    "kuru",
+    "panchala",
+    "matsya",
+    "madra",
+    "dwaraka",
+    "sindhu"
+  ],
+  "chronological_timeline": [
+    {
+      "id": "day03_event_001",
+      "title": "Bhishma drives fiercely into the Pandava ranks.",
+      "stage": "sunrise",
+      "summary": "Bhishma drives fiercely into the Pandava ranks.",
+      "detailed_explanation": "Bhishma drives fiercely into the Pandava ranks. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_002",
+      "title": "Duryodhana's confidence rises when Bhishma's pressure grows.",
+      "stage": "sunrise",
+      "summary": "Duryodhana's confidence rises when Bhishma's pressure grows.",
+      "detailed_explanation": "Duryodhana's confidence rises when Bhishma's pressure grows. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_003",
+      "title": "Arjuna resists Bhishma but still shows reluctance rooted in reverence.",
+      "stage": "main_battle",
+      "summary": "Arjuna resists Bhishma but still shows reluctance rooted in reverence.",
+      "detailed_explanation": "Arjuna resists Bhishma but still shows reluctance rooted in reverence. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_004",
+      "title": "Krishna rebukes Arjuna's softness toward the grandsire.",
+      "stage": "main_battle",
+      "summary": "Krishna rebukes Arjuna's softness toward the grandsire.",
+      "detailed_explanation": "Krishna rebukes Arjuna's softness toward the grandsire. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_005",
+      "title": "Bhishma welcomes the idea of death at Krishna's hands in devotional ret...",
+      "stage": "main_battle",
+      "summary": "Bhishma welcomes the idea of death at Krishna's hands in devotional retellings of the episode.",
+      "detailed_explanation": "Bhishma welcomes the idea of death at Krishna's hands in devotional retellings of the episode. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_006",
+      "title": "Krishna leaps down or moves forward as though to break his noncombatant...",
+      "stage": "main_battle",
+      "summary": "Krishna leaps down or moves forward as though to break his noncombatant vow.",
+      "detailed_explanation": "Krishna leaps down or moves forward as though to break his noncombatant vow. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_007",
+      "title": "Arjuna restrains Krishna and renews his commitment to fight.",
+      "stage": "main_battle",
+      "summary": "Arjuna restrains Krishna and renews his commitment to fight.",
+      "detailed_explanation": "Arjuna restrains Krishna and renews his commitment to fight. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_008",
+      "title": "Bhima maintains pressure elsewhere against Kaurava troops.",
+      "stage": "afternoon",
+      "summary": "Bhima maintains pressure elsewhere against Kaurava troops.",
+      "detailed_explanation": "Bhima maintains pressure elsewhere against Kaurava troops. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_009",
+      "title": "The Pandava army survives but sees that sentiment toward Bhishma is cos...",
+      "stage": "afternoon",
+      "summary": "The Pandava army survives but sees that sentiment toward Bhishma is costly.",
+      "detailed_explanation": "The Pandava army survives but sees that sentiment toward Bhishma is costly. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_010",
+      "title": "The day strengthens the need for a special strategy against Bhishma.",
+      "stage": "sunset",
+      "summary": "The day strengthens the need for a special strategy against Bhishma.",
+      "detailed_explanation": "The day strengthens the need for a special strategy against Bhishma. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "sunrise_to_sunset_full_sequence": [
+    {
+      "id": "day03_event_001",
+      "title": "Bhishma drives fiercely into the Pandava ranks.",
+      "stage": "sunrise",
+      "summary": "Bhishma drives fiercely into the Pandava ranks.",
+      "detailed_explanation": "Bhishma drives fiercely into the Pandava ranks. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_002",
+      "title": "Duryodhana's confidence rises when Bhishma's pressure grows.",
+      "stage": "sunrise",
+      "summary": "Duryodhana's confidence rises when Bhishma's pressure grows.",
+      "detailed_explanation": "Duryodhana's confidence rises when Bhishma's pressure grows. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_003",
+      "title": "Arjuna resists Bhishma but still shows reluctance rooted in reverence.",
+      "stage": "main_battle",
+      "summary": "Arjuna resists Bhishma but still shows reluctance rooted in reverence.",
+      "detailed_explanation": "Arjuna resists Bhishma but still shows reluctance rooted in reverence. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_004",
+      "title": "Krishna rebukes Arjuna's softness toward the grandsire.",
+      "stage": "main_battle",
+      "summary": "Krishna rebukes Arjuna's softness toward the grandsire.",
+      "detailed_explanation": "Krishna rebukes Arjuna's softness toward the grandsire. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_005",
+      "title": "Bhishma welcomes the idea of death at Krishna's hands in devotional ret...",
+      "stage": "main_battle",
+      "summary": "Bhishma welcomes the idea of death at Krishna's hands in devotional retellings of the episode.",
+      "detailed_explanation": "Bhishma welcomes the idea of death at Krishna's hands in devotional retellings of the episode. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_006",
+      "title": "Krishna leaps down or moves forward as though to break his noncombatant...",
+      "stage": "main_battle",
+      "summary": "Krishna leaps down or moves forward as though to break his noncombatant vow.",
+      "detailed_explanation": "Krishna leaps down or moves forward as though to break his noncombatant vow. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_007",
+      "title": "Arjuna restrains Krishna and renews his commitment to fight.",
+      "stage": "main_battle",
+      "summary": "Arjuna restrains Krishna and renews his commitment to fight.",
+      "detailed_explanation": "Arjuna restrains Krishna and renews his commitment to fight. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_008",
+      "title": "Bhima maintains pressure elsewhere against Kaurava troops.",
+      "stage": "afternoon",
+      "summary": "Bhima maintains pressure elsewhere against Kaurava troops.",
+      "detailed_explanation": "Bhima maintains pressure elsewhere against Kaurava troops. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_009",
+      "title": "The Pandava army survives but sees that sentiment toward Bhishma is cos...",
+      "stage": "afternoon",
+      "summary": "The Pandava army survives but sees that sentiment toward Bhishma is costly.",
+      "detailed_explanation": "The Pandava army survives but sees that sentiment toward Bhishma is costly. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day03_event_010",
+      "title": "The day strengthens the need for a special strategy against Bhishma.",
+      "stage": "sunset",
+      "summary": "The day strengthens the need for a special strategy against Bhishma.",
+      "detailed_explanation": "The day strengthens the need for a special strategy against Bhishma. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 3, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_03",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "generated_by": "tools/expand_knowledge_base.js",
+    "rag_priority": "high",
+    "review_status": "needs_exact_critical_edition_verse_mapping"
+  },
+  "source_note": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. When this file uses public-domain summaries, K. M. Ganguli's English translation, traditional retellings, Purana-linked materials, or later regional traditions, the source status is named so retrieval can preserve uncertainty.",
+  "retrieval_chunks": [
+    {
+      "id": "day03_retrieval_chunk_001",
+      "topic": "battlefield atmosphere",
+      "title": "Day 3 retrieval note - battlefield atmosphere",
+      "content": "For Day 3, battlefield atmosphere should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "battlefield_atmosphere",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_002",
+      "topic": "formation logic",
+      "title": "Day 3 retrieval note - formation logic",
+      "content": "For Day 3, formation logic should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "formation_logic",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_003",
+      "topic": "commander intention",
+      "title": "Day 3 retrieval note - commander intention",
+      "content": "For Day 3, commander intention should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "commander_intention",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_004",
+      "topic": "Pandava response",
+      "title": "Day 3 retrieval note - Pandava response",
+      "content": "For Day 3, Pandava response should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_andava_response",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_005",
+      "topic": "Kaurava pressure",
+      "title": "Day 3 retrieval note - Kaurava pressure",
+      "content": "For Day 3, Kaurava pressure should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_aurava_pressure",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_006",
+      "topic": "Krishna's strategic presence",
+      "title": "Day 3 retrieval note - Krishna's strategic presence",
+      "content": "For Day 3, Krishna's strategic presence should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_rishna_s_strategic_presence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_007",
+      "topic": "Arjuna's role",
+      "title": "Day 3 retrieval note - Arjuna's role",
+      "content": "For Day 3, Arjuna's role should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_rjuna_s_role",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_008",
+      "topic": "Bhima's role",
+      "title": "Day 3 retrieval note - Bhima's role",
+      "content": "For Day 3, Bhima's role should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_hima_s_role",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_009",
+      "topic": "Yudhishthira's risk",
+      "title": "Day 3 retrieval note - Yudhishthira's risk",
+      "content": "For Day 3, Yudhishthira's risk should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_udhishthira_s_risk",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_010",
+      "topic": "Dhrishtadyumna's command",
+      "title": "Day 3 retrieval note - Dhrishtadyumna's command",
+      "content": "For Day 3, Dhrishtadyumna's command should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_hrishtadyumna_s_command",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_011",
+      "topic": "Drona's influence",
+      "title": "Day 3 retrieval note - Drona's influence",
+      "content": "For Day 3, Drona's influence should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_rona_s_influence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_012",
+      "topic": "Bhishma phase memory",
+      "title": "Day 3 retrieval note - Bhishma phase memory",
+      "content": "For Day 3, Bhishma phase memory should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_hishma_phase_memory",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_013",
+      "topic": "Karna phase memory",
+      "title": "Day 3 retrieval note - Karna phase memory",
+      "content": "For Day 3, Karna phase memory should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_arna_phase_memory",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_014",
+      "topic": "moral ambiguity",
+      "title": "Day 3 retrieval note - moral ambiguity",
+      "content": "For Day 3, moral ambiguity should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "moral_ambiguity",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_015",
+      "topic": "dharma-yuddha rules",
+      "title": "Day 3 retrieval note - dharma-yuddha rules",
+      "content": "For Day 3, dharma-yuddha rules should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "dharma_yuddha_rules",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_016",
+      "topic": "casualty pattern",
+      "title": "Day 3 retrieval note - casualty pattern",
+      "content": "For Day 3, casualty pattern should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "casualty_pattern",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_017",
+      "topic": "ordinary soldiers",
+      "title": "Day 3 retrieval note - ordinary soldiers",
+      "content": "For Day 3, ordinary soldiers should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "ordinary_soldiers",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_018",
+      "topic": "chariot warfare",
+      "title": "Day 3 retrieval note - chariot warfare",
+      "content": "For Day 3, chariot warfare should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "chariot_warfare",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_019",
+      "topic": "elephant warfare",
+      "title": "Day 3 retrieval note - elephant warfare",
+      "content": "For Day 3, elephant warfare should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "elephant_warfare",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_020",
+      "topic": "cavalry movement",
+      "title": "Day 3 retrieval note - cavalry movement",
+      "content": "For Day 3, cavalry movement should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "cavalry_movement",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_021",
+      "topic": "archery exchanges",
+      "title": "Day 3 retrieval note - archery exchanges",
+      "content": "For Day 3, archery exchanges should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "archery_exchanges",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_022",
+      "topic": "vow fulfillment",
+      "title": "Day 3 retrieval note - vow fulfillment",
+      "content": "For Day 3, vow fulfillment should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "vow_fulfillment",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_023",
+      "topic": "family grief",
+      "title": "Day 3 retrieval note - family grief",
+      "content": "For Day 3, family grief should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "family_grief",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_024",
+      "topic": "allied kingdoms",
+      "title": "Day 3 retrieval note - allied kingdoms",
+      "content": "For Day 3, allied kingdoms should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "allied_kingdoms",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_025",
+      "topic": "source caution",
+      "title": "Day 3 retrieval note - source caution",
+      "content": "For Day 3, source caution should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "source_caution",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_026",
+      "topic": "regional retelling caution",
+      "title": "Day 3 retrieval note - regional retelling caution",
+      "content": "For Day 3, regional retelling caution should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "regional_retelling_caution",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_027",
+      "topic": "Critical Edition verification",
+      "title": "Day 3 retrieval note - Critical Edition verification",
+      "content": "For Day 3, Critical Edition verification should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_ritical_dition_verification",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_028",
+      "topic": "RAG retrieval guidance",
+      "title": "Day 3 retrieval note - RAG retrieval guidance",
+      "content": "For Day 3, RAG retrieval guidance should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_retrieval_guidance",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_029",
+      "topic": "common misconception",
+      "title": "Day 3 retrieval note - common misconception",
+      "content": "For Day 3, common misconception should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "common_misconception",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_030",
+      "topic": "moral lesson",
+      "title": "Day 3 retrieval note - moral lesson",
+      "content": "For Day 3, moral lesson should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "moral_lesson",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_031",
+      "topic": "strategic consequence",
+      "title": "Day 3 retrieval note - strategic consequence",
+      "content": "For Day 3, strategic consequence should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "strategic_consequence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_032",
+      "topic": "sunrise-to-sunset chronology",
+      "title": "Day 3 retrieval note - sunrise-to-sunset chronology",
+      "content": "For Day 3, sunrise-to-sunset chronology should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "sunrise_to_sunset_chronology",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_033",
+      "topic": "after-war consequence",
+      "title": "Day 3 retrieval note - after-war consequence",
+      "content": "For Day 3, after-war consequence should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "after_war_consequence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_034",
+      "topic": "hidden gem",
+      "title": "Day 3 retrieval note - hidden gem",
+      "content": "For Day 3, hidden gem should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "hidden_gem",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_035",
+      "topic": "conversation context",
+      "title": "Day 3 retrieval note - conversation context",
+      "content": "For Day 3, conversation context should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "conversation_context",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_036",
+      "topic": "weapon context",
+      "title": "Day 3 retrieval note - weapon context",
+      "content": "For Day 3, weapon context should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "weapon_context",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_037",
+      "topic": "astra restraint",
+      "title": "Day 3 retrieval note - astra restraint",
+      "content": "For Day 3, astra restraint should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "astra_restraint",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_038",
+      "topic": "psychological pressure",
+      "title": "Day 3 retrieval note - psychological pressure",
+      "content": "For Day 3, psychological pressure should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "psychological_pressure",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_039",
+      "topic": "Duryodhana's anxiety",
+      "title": "Day 3 retrieval note - Duryodhana's anxiety",
+      "content": "For Day 3, Duryodhana's anxiety should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_uryodhana_s_anxiety",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_040",
+      "topic": "Sanjaya's narration",
+      "title": "Day 3 retrieval note - Sanjaya's narration",
+      "content": "For Day 3, Sanjaya's narration should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_anjaya_s_narration",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_041",
+      "topic": "Dhritarashtra's reception",
+      "title": "Day 3 retrieval note - Dhritarashtra's reception",
+      "content": "For Day 3, Dhritarashtra's reception should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_hritarashtra_s_reception",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_042",
+      "topic": "camp reaction",
+      "title": "Day 3 retrieval note - camp reaction",
+      "content": "For Day 3, camp reaction should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "camp_reaction",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_043",
+      "topic": "night boundary",
+      "title": "Day 3 retrieval note - night boundary",
+      "content": "For Day 3, night boundary should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "night_boundary",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_044",
+      "topic": "heroic code",
+      "title": "Day 3 retrieval note - heroic code",
+      "content": "For Day 3, heroic code should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "heroic_code",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_045",
+      "topic": "erosion of rules",
+      "title": "Day 3 retrieval note - erosion of rules",
+      "content": "For Day 3, erosion of rules should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "erosion_of_rules",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_046",
+      "topic": "Krishna as guide",
+      "title": "Day 3 retrieval note - Krishna as guide",
+      "content": "For Day 3, Krishna as guide should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "_rishna_as_guide",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_047",
+      "topic": "fate and agency",
+      "title": "Day 3 retrieval note - fate and agency",
+      "content": "For Day 3, fate and agency should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "fate_and_agency",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_048",
+      "topic": "teacher-student tension",
+      "title": "Day 3 retrieval note - teacher-student tension",
+      "content": "For Day 3, teacher-student tension should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "teacher_student_tension",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_049",
+      "topic": "kinship conflict",
+      "title": "Day 3 retrieval note - kinship conflict",
+      "content": "For Day 3, kinship conflict should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "kinship_conflict",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day03_retrieval_chunk_050",
+      "topic": "legacy",
+      "title": "Day 3 retrieval note - legacy",
+      "content": "For Day 3, legacy should be understood through the day's central arc: Bhishma's slaughter becomes so severe that Krishna grows angry at Arjuna's restraint. In a famous traditional episode, Krishna leaps from the chariot as if to attack Bhishma himself, testing his vow not to fight. Arjuna stops Krishna and promises to fight with greater seriousness. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_03",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_03",
+        "legacy",
+        "rag_chunk"
+      ]
+    }
+  ]
+}

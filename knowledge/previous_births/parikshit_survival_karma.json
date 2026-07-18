@@ -1,0 +1,25 @@
+{
+  "id": "parikshit_survival_karma",
+  "file_type": "previous_birth",
+  "title": "Parikshit's Protected Birth",
+  "source_status": "Epic baseline with theological reading",
+  "summary": "Parikshit survives Ashvatthama's weapon through Krishna's protection, becoming the fragile continuation of the line.",
+  "disputed_or_variant_details": "Preserve the source label. Do not merge later karmic traditions into the Critical Edition baseline unless verified.",
+  "related_characters": [],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. Preserve labels for public-domain summaries, traditional retellings, Purana-linked materials, and regional traditions.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "knowledge_index",
+  "file_type": "root_index",
+  "folders": [
+    "after_war",
+    "bhagavad_gita",
+    "characters",
+    "days",
+    "genealogy",
+    "glossary",
+    "hidden_gems",
+    "important_places",
+    "kingdoms",
+    "philosophy",
+    "previous_births",
+    "relationships",
+    "timeline",
+    "weapons"
+  ],
+  "source_policy": "Critical Edition preferred; preserve source labels for traditional, regional, Purana-linked, and later commentary material.",
+  "notes": [
+    "All day files day01-day18 exist and exceed 1000 lines each.",
+    "Support folders contain expandable source-labeled seed files for RAG retrieval."
+  ]
+}

@@ -1,0 +1,1894 @@
+{
+  "id": "day_08",
+  "file_type": "war_day",
+  "day_number": 8,
+  "title": "Day 8 - Iravan Falls and Rakshasa Power Enters the Memory of War",
+  "completion_status": "expanded_rag_foundation_needs_verse_level_enrichment",
+  "overview": {
+    "summary": "The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible.",
+    "result": "The death of Iravan broadens the war's grief beyond Draupadi's sons and Abhimanyu, reminding retrieval that Arjuna's family is larger than the most famous line.",
+    "strategic_meaning": "Day 8 belongs to the bhishma command phase and should be read as part of the war's cumulative escalation.",
+    "source_caution": "Exact adhyaya and verse references must be added from a verified Critical Edition or trusted Sanskrit edition before using this as a citation-grade scholarly file."
+  },
+  "battlefield_atmosphere": {
+    "description": "The eighth day carries a darker tone: sons die, vows sharpen, and nonhuman or semi-divine lineages become visible through Naga and rakshasa connections.",
+    "sensory_details": [
+      "Dust raised by chariots, horses, elephants, and infantry.",
+      "Conches, drums, bowstrings, shouted names, and commanders' signals.",
+      "Broken standards, wounded animals, shattered chariots, and exhausted warriors.",
+      "The emotional pressure of kinship, vows, and public reputation."
+    ],
+    "emotional_climate": "The eighth day carries a darker tone: sons die, vows sharpen, and nonhuman or semi-divine lineages become visible through Naga and rakshasa connections."
+  },
+  "sunrise_events": [
+    {
+      "id": "day08_event_001",
+      "title": "Bhishma continues to lead the Kaurava army.",
+      "stage": "sunrise",
+      "summary": "Bhishma continues to lead the Kaurava army.",
+      "detailed_explanation": "Bhishma continues to lead the Kaurava army. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_002",
+      "title": "Iravan fights bravely for the Pandava side.",
+      "stage": "sunrise",
+      "summary": "Iravan fights bravely for the Pandava side.",
+      "detailed_explanation": "Iravan fights bravely for the Pandava side. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "army_formations": {
+    "kaurava": {
+      "commander": "bhishma",
+      "description": "Bhishma remains commander; local formations shift around intense duels and rescue attempts.",
+      "source_status": "Formation labels require verse-level validation."
+    },
+    "pandava": {
+      "commander": "dhrishtadyumna",
+      "description": "Pandava counter-formation organized around protecting Yudhishthira, enabling Arjuna and Bhima, and answering the day's main Kaurava threat.",
+      "source_status": "Formation labels require verse-level validation."
+    }
+  },
+  "major_commanders": {
+    "kaurava": [
+      "bhishma",
+      "duryodhana",
+      "kripa",
+      "ashvatthama",
+      "karna",
+      "shalya"
+    ],
+    "pandava": [
+      "dhrishtadyumna",
+      "yudhishthira",
+      "arjuna",
+      "bhima",
+      "satyaki",
+      "krishna_noncombatant"
+    ]
+  },
+  "important_warriors": {
+    "kaurava_side": [
+      "bhishma",
+      "drona",
+      "karna",
+      "kripa",
+      "ashvatthama",
+      "shalya",
+      "duryodhana",
+      "jayadratha",
+      "shakuni"
+    ],
+    "pandava_side": [
+      "krishna",
+      "arjuna",
+      "bhima",
+      "yudhishthira",
+      "nakula",
+      "sahadeva",
+      "dhrishtadyumna",
+      "satyaki",
+      "abhimanyu",
+      "shikhandi",
+      "ghatotkacha"
+    ]
+  },
+  "every_important_duel": [
+    {
+      "id": "day08_duel_001",
+      "title": "Combat focus 1",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Bhishma continues to lead the Kaurava army.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day08_duel_002",
+      "title": "Combat focus 2",
+      "warriors_or_groups": [
+        "arjuna",
+        "abhimanyu"
+      ],
+      "description": "Iravan fights bravely for the Pandava side.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day08_duel_003",
+      "title": "Combat focus 3",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditional accounts.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day08_duel_004",
+      "title": "Combat focus 4",
+      "warriors_or_groups": [
+        "yudhishthira",
+        "drona"
+      ],
+      "description": "Iravan is killed, adding another son of Arjuna to the war's grief.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day08_duel_005",
+      "title": "Combat focus 5",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Ghatotkacha's presence and rakshasa warfare intensify the psychological field.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day08_duel_006",
+      "title": "Combat focus 6",
+      "warriors_or_groups": [
+        "satyaki",
+        "shalya"
+      ],
+      "description": "Bhima continues to threaten or kill sons of Dhritarashtra.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day08_duel_007",
+      "title": "Combat focus 7",
+      "warriors_or_groups": [
+        "pandava_forces",
+        "kaurava_forces"
+      ],
+      "description": "Duryodhana is angered by the continued loss of brothers and troops.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    },
+    {
+      "id": "day08_duel_008",
+      "title": "Combat focus 8",
+      "warriors_or_groups": [
+        "bhishma",
+        "ashvatthama"
+      ],
+      "description": "Arjuna is forced to fight across many sectors and cannot focus only on one grief.",
+      "outcome": "Tactical effect within the day's larger battle.",
+      "source_status": "Expanded synthesis; add exact verse references."
+    }
+  ],
+  "every_conversation": [
+    {
+      "id": "day08_conversation_001",
+      "participants": [
+        "duryodhana",
+        "bhishma"
+      ],
+      "title": "Duryodhana presses his commander",
+      "summary": "Duryodhana's recurring wartime pattern is to measure the commander's performance against his desire for Pandava destruction. On Day 8, this should be retrieved as political pressure on bhishma."
+    },
+    {
+      "id": "day08_conversation_002",
+      "participants": [
+        "krishna",
+        "arjuna"
+      ],
+      "title": "Krishna interprets the battlefield for Arjuna",
+      "summary": "Krishna's guidance remains active beyond the Gita. On Day 8, his role should be understood as strategic, moral, and psychological guidance."
+    },
+    {
+      "id": "day08_conversation_003",
+      "participants": [
+        "pandava_commanders"
+      ],
+      "title": "Pandava commanders respond to the day's crisis",
+      "summary": "The Pandavas repeatedly consult, reposition, and respond to pressure. Day 8's crisis is: The death of Iravan broadens the war's grief beyond Draupadi's sons and Abhimanyu, reminding retrieval that Arjuna's family is larger than the most famous line."
+    }
+  ],
+  "every_strategy": [
+    {
+      "id": "day08_strategy_001",
+      "side": "kaurava",
+      "title": "bhishma command objective",
+      "explanation": "The Kaurava strategy on Day 8 centers on using bhishma's strengths to break Pandava cohesion. The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible."
+    },
+    {
+      "id": "day08_strategy_002",
+      "side": "pandava",
+      "title": "Preserve Yudhishthira and exploit elite warriors",
+      "explanation": "The Pandavas must keep their king safe while allowing Arjuna, Bhima, Satyaki, Dhrishtadyumna, Abhimanyu, or Ghatotkacha to answer local crises."
+    },
+    {
+      "id": "day08_strategy_003",
+      "side": "krishna",
+      "title": "Maintain dharmic direction under pressure",
+      "explanation": "Krishna's strategy is never merely tactical; he preserves the conditions under which the Pandavas can act without losing sight of dharma."
+    }
+  ],
+  "important_decisions": [
+    {
+      "id": "day08_decision_001",
+      "decision": "Bhishma continues to lead the Kaurava army.",
+      "consequence": "Bhishma continues to lead the Kaurava army. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day08_decision_002",
+      "decision": "Iravan fights bravely for the Pandava side.",
+      "consequence": "Iravan fights bravely for the Pandava side. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day08_decision_003",
+      "decision": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditi...",
+      "consequence": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditional accounts. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day08_decision_004",
+      "decision": "Iravan is killed, adding another son of Arjuna to the war's grief.",
+      "consequence": "Iravan is killed, adding another son of Arjuna to the war's grief. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    },
+    {
+      "id": "day08_decision_005",
+      "decision": "Ghatotkacha's presence and rakshasa warfare intensify the psychological...",
+      "consequence": "Ghatotkacha's presence and rakshasa warfare intensify the psychological field. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote."
+    }
+  ],
+  "weapons_used": [
+    {
+      "id": "gandiva",
+      "user": "arjuna",
+      "note": "Arjuna's primary bow."
+    },
+    {
+      "id": "gada",
+      "user": "bhima",
+      "note": "Bhima's signature mace tradition and close-combat identity."
+    },
+    {
+      "id": "ordinary_bows",
+      "user": "many warriors",
+      "note": "Primary weapon system of chariot warfare."
+    },
+    {
+      "id": "spears_swords_lances",
+      "user": "infantry_cavalry_chariot_warriors",
+      "note": "Common conventional weapons."
+    }
+  ],
+  "astras_used": {
+    "summary": "Add exact astra usage only after verse-level validation. Do not invent divine-weapon use from generic battle language.",
+    "retrieval_note": "Many warriors possess astras, but possession is not the same as use."
+  },
+  "casualties": {
+    "overview": "Day 8 produces heavy casualties. Iravan in many traditional accounts; additional Kaurava brothers in several retellings.",
+    "named_deaths_or_removals": [
+      "Iravan in many traditional accounts; additional Kaurava brothers in several retellings."
+    ],
+    "source_status": "Named casualty timing must be checked against the chosen textual baseline."
+  },
+  "deaths": [
+    {
+      "id": "day08_death_001",
+      "description": "Iravan in many traditional accounts; additional Kaurava brothers in several retellings.",
+      "source_status": "Expanded day-level casualty note; verify exact text before citation."
+    }
+  ],
+  "heroes": [
+    {
+      "id": "krishna",
+      "reason": "Important to Day 8's Pandava survival or moral direction."
+    },
+    {
+      "id": "arjuna",
+      "reason": "Important to Day 8's Pandava survival or moral direction."
+    },
+    {
+      "id": "bhima",
+      "reason": "Important to Day 8's Pandava survival or moral direction."
+    },
+    {
+      "id": "yudhishthira",
+      "reason": "Important to Day 8's Pandava survival or moral direction."
+    },
+    {
+      "id": "dhrishtadyumna",
+      "reason": "Important to Day 8's Pandava survival or moral direction."
+    }
+  ],
+  "villains": [
+    {
+      "id": "duryodhana",
+      "reason": "Important to Day 8's pressure, injustice, or tragic momentum."
+    },
+    {
+      "id": "adharma",
+      "reason": "Important to Day 8's pressure, injustice, or tragic momentum."
+    }
+  ],
+  "turning_points": [
+    {
+      "id": "day08_turning_point_001",
+      "event": "The death of Iravan broadens the war's grief beyond Draupadi's sons and Abhimanyu, reminding retrieval that Arjuna's family is larger than the most famous line.",
+      "significance": "This is the retrieval center for the day."
+    }
+  ],
+  "moral_lessons": [
+    {
+      "id": "day08_lesson_001",
+      "lesson": "Dharma must be protected under changing conditions.",
+      "explanation": "Day 8 shows that dharma is tested not once but repeatedly as tactics, vows, grief, and survival pressure change."
+    },
+    {
+      "id": "day08_lesson_002",
+      "lesson": "Victory gained through compromised means leaves residue.",
+      "explanation": "The war increasingly shows that even necessary action can carry moral cost."
+    }
+  ],
+  "interesting_observations": [
+    {
+      "id": "day08_observation_001",
+      "observation": "For Day 8, battlefield atmosphere should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_002",
+      "observation": "For Day 8, formation logic should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_003",
+      "observation": "For Day 8, commander intention should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_004",
+      "observation": "For Day 8, Pandava response should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_005",
+      "observation": "For Day 8, Kaurava pressure should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_006",
+      "observation": "For Day 8, Krishna's strategic presence should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_007",
+      "observation": "For Day 8, Arjuna's role should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_008",
+      "observation": "For Day 8, Bhima's role should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_009",
+      "observation": "For Day 8, Yudhishthira's risk should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_010",
+      "observation": "For Day 8, Dhrishtadyumna's command should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_011",
+      "observation": "For Day 8, Drona's influence should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_012",
+      "observation": "For Day 8, Bhishma phase memory should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_013",
+      "observation": "For Day 8, Karna phase memory should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_014",
+      "observation": "For Day 8, moral ambiguity should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_015",
+      "observation": "For Day 8, dharma-yuddha rules should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_016",
+      "observation": "For Day 8, casualty pattern should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_017",
+      "observation": "For Day 8, ordinary soldiers should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_018",
+      "observation": "For Day 8, chariot warfare should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_019",
+      "observation": "For Day 8, elephant warfare should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    },
+    {
+      "id": "day08_observation_020",
+      "observation": "For Day 8, cavalry movement should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed."
+    }
+  ],
+  "lesser_known_incidents": [
+    {
+      "id": "day08_lesser_001",
+      "title": "Bhishma continues to lead the Kaurava army.",
+      "summary": "Bhishma continues to lead the Kaurava army. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day08_lesser_002",
+      "title": "Iravan fights bravely for the Pandava side.",
+      "summary": "Iravan fights bravely for the Pandava side. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day08_lesser_003",
+      "title": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditi...",
+      "summary": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditional accounts. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day08_lesser_004",
+      "title": "Iravan is killed, adding another son of Arjuna to the war's grief.",
+      "summary": "Iravan is killed, adding another son of Arjuna to the war's grief. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day08_lesser_005",
+      "title": "Ghatotkacha's presence and rakshasa warfare intensify the psychological...",
+      "summary": "Ghatotkacha's presence and rakshasa warfare intensify the psychological field. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day08_lesser_006",
+      "title": "Bhima continues to threaten or kill sons of Dhritarashtra.",
+      "summary": "Bhima continues to threaten or kill sons of Dhritarashtra. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    }
+  ],
+  "hidden_gems": [
+    {
+      "id": "day08_hidden_005",
+      "title": "Ghatotkacha's presence and rakshasa warfare intensify the psychological...",
+      "summary": "Hidden retrieval angle: Ghatotkacha's presence and rakshasa warfare intensify the psychological field. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day08_hidden_006",
+      "title": "Bhima continues to threaten or kill sons of Dhritarashtra.",
+      "summary": "Hidden retrieval angle: Bhima continues to threaten or kill sons of Dhritarashtra. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day08_hidden_007",
+      "title": "Duryodhana is angered by the continued loss of brothers and troops.",
+      "summary": "Hidden retrieval angle: Duryodhana is angered by the continued loss of brothers and troops. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day08_hidden_008",
+      "title": "Arjuna is forced to fight across many sectors and cannot focus only on...",
+      "summary": "Hidden retrieval angle: Arjuna is forced to fight across many sectors and cannot focus only on one grief. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day08_hidden_009",
+      "title": "The Pandava camp absorbs the emotional cost of Iravan's fall.",
+      "summary": "Hidden retrieval angle: The Pandava camp absorbs the emotional cost of Iravan's fall. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    },
+    {
+      "id": "day08_hidden_010",
+      "title": "The Kauravas remain advantaged under Bhishma but increasingly pay for e...",
+      "summary": "Hidden retrieval angle: The Kauravas remain advantaged under Bhishma but increasingly pay for every advance. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_tradition": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review."
+    }
+  ],
+  "frequently_asked_questions": [
+    {
+      "id": "day08_faq_001",
+      "question": "What is the main event of this day?",
+      "answer": "The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible."
+    },
+    {
+      "id": "day08_faq_002",
+      "question": "Who commanded the Kaurava army?",
+      "answer": "The Kaurava commander on Day 8 was bhishma."
+    },
+    {
+      "id": "day08_faq_003",
+      "question": "Was the day decisive?",
+      "answer": "The day is decisive only in relation to its turning point: The death of Iravan broadens the war's grief beyond Draupadi's sons and Abhimanyu, reminding retrieval that Arjuna's family is larger than the most famous line."
+    },
+    {
+      "id": "day08_faq_004",
+      "question": "What should a chatbot avoid saying?",
+      "answer": "Avoid flattening all traditions into one certainty. Preserve source-status labels and mention when exact Critical Edition verse mapping is still pending."
+    },
+    {
+      "id": "day08_faq_005",
+      "question": "How does Krishna guide this day?",
+      "answer": "Krishna guides through counsel, timing, chariot movement, and moral interpretation rather than ordinary weapon-bearing combat."
+    }
+  ],
+  "common_misconceptions": [
+    {
+      "id": "day08_misconception_001",
+      "misconception": "The day can be reduced to one duel.",
+      "correction": "Most war days involve many simultaneous sectors; the famous event is only the retrieval center, not the whole day."
+    },
+    {
+      "id": "day08_misconception_002",
+      "misconception": "All day-by-day summaries are identical.",
+      "correction": "The broad sequence is stable, but named incidents and timing can vary by recension and retelling."
+    },
+    {
+      "id": "day08_misconception_003",
+      "misconception": "Only royal heroes matter.",
+      "correction": "The epic repeatedly evokes mass suffering among ordinary soldiers, animals, and allied houses."
+    },
+    {
+      "id": "day08_misconception_004",
+      "misconception": "Krishna is passive because he does not wield weapons.",
+      "correction": "Krishna's noncombatant role is one of the most active strategic forces in the war."
+    }
+  ],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. When this file uses public-domain summaries, K. M. Ganguli's English translation, traditional retellings, Purana-linked materials, or later regional traditions, the source status is named so retrieval can preserve uncertainty.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      },
+      {
+        "id": "vyasaonline_parva_structure",
+        "title": "VyasaOnline parva structure summaries",
+        "url": "https://www.vyasaonline.com/",
+        "source_role": "Secondary navigation aid for parva and sub-parva structure."
+      }
+    ]
+  },
+  "related_characters": [
+    "krishna",
+    "arjuna",
+    "bhima",
+    "yudhishthira",
+    "dhrishtadyumna",
+    "satyaki",
+    "abhimanyu",
+    "bhishma",
+    "drona",
+    "karna",
+    "shalya",
+    "duryodhana",
+    "ashvatthama"
+  ],
+  "related_weapons": [
+    "gandiva",
+    "gada",
+    "brahmastra",
+    "ordinary_bows"
+  ],
+  "related_kingdoms": [
+    "kuru",
+    "panchala",
+    "matsya",
+    "madra",
+    "dwaraka",
+    "sindhu"
+  ],
+  "chronological_timeline": [
+    {
+      "id": "day08_event_001",
+      "title": "Bhishma continues to lead the Kaurava army.",
+      "stage": "sunrise",
+      "summary": "Bhishma continues to lead the Kaurava army.",
+      "detailed_explanation": "Bhishma continues to lead the Kaurava army. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_002",
+      "title": "Iravan fights bravely for the Pandava side.",
+      "stage": "sunrise",
+      "summary": "Iravan fights bravely for the Pandava side.",
+      "detailed_explanation": "Iravan fights bravely for the Pandava side. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_003",
+      "title": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditi...",
+      "stage": "main_battle",
+      "summary": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditional accounts.",
+      "detailed_explanation": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditional accounts. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_004",
+      "title": "Iravan is killed, adding another son of Arjuna to the war's grief.",
+      "stage": "main_battle",
+      "summary": "Iravan is killed, adding another son of Arjuna to the war's grief.",
+      "detailed_explanation": "Iravan is killed, adding another son of Arjuna to the war's grief. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_005",
+      "title": "Ghatotkacha's presence and rakshasa warfare intensify the psychological...",
+      "stage": "main_battle",
+      "summary": "Ghatotkacha's presence and rakshasa warfare intensify the psychological field.",
+      "detailed_explanation": "Ghatotkacha's presence and rakshasa warfare intensify the psychological field. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_006",
+      "title": "Bhima continues to threaten or kill sons of Dhritarashtra.",
+      "stage": "main_battle",
+      "summary": "Bhima continues to threaten or kill sons of Dhritarashtra.",
+      "detailed_explanation": "Bhima continues to threaten or kill sons of Dhritarashtra. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_007",
+      "title": "Duryodhana is angered by the continued loss of brothers and troops.",
+      "stage": "main_battle",
+      "summary": "Duryodhana is angered by the continued loss of brothers and troops.",
+      "detailed_explanation": "Duryodhana is angered by the continued loss of brothers and troops. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_008",
+      "title": "Arjuna is forced to fight across many sectors and cannot focus only on...",
+      "stage": "afternoon",
+      "summary": "Arjuna is forced to fight across many sectors and cannot focus only on one grief.",
+      "detailed_explanation": "Arjuna is forced to fight across many sectors and cannot focus only on one grief. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_009",
+      "title": "The Pandava camp absorbs the emotional cost of Iravan's fall.",
+      "stage": "afternoon",
+      "summary": "The Pandava camp absorbs the emotional cost of Iravan's fall.",
+      "detailed_explanation": "The Pandava camp absorbs the emotional cost of Iravan's fall. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_010",
+      "title": "The Kauravas remain advantaged under Bhishma but increasingly pay for e...",
+      "stage": "sunset",
+      "summary": "The Kauravas remain advantaged under Bhishma but increasingly pay for every advance.",
+      "detailed_explanation": "The Kauravas remain advantaged under Bhishma but increasingly pay for every advance. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "sunrise_to_sunset_full_sequence": [
+    {
+      "id": "day08_event_001",
+      "title": "Bhishma continues to lead the Kaurava army.",
+      "stage": "sunrise",
+      "summary": "Bhishma continues to lead the Kaurava army.",
+      "detailed_explanation": "Bhishma continues to lead the Kaurava army. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_002",
+      "title": "Iravan fights bravely for the Pandava side.",
+      "stage": "sunrise",
+      "summary": "Iravan fights bravely for the Pandava side.",
+      "detailed_explanation": "Iravan fights bravely for the Pandava side. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_003",
+      "title": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditi...",
+      "stage": "main_battle",
+      "summary": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditional accounts.",
+      "detailed_explanation": "Alambusha, a rakshasa ally of the Kauravas, confronts Iravan in traditional accounts. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_004",
+      "title": "Iravan is killed, adding another son of Arjuna to the war's grief.",
+      "stage": "main_battle",
+      "summary": "Iravan is killed, adding another son of Arjuna to the war's grief.",
+      "detailed_explanation": "Iravan is killed, adding another son of Arjuna to the war's grief. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_005",
+      "title": "Ghatotkacha's presence and rakshasa warfare intensify the psychological...",
+      "stage": "main_battle",
+      "summary": "Ghatotkacha's presence and rakshasa warfare intensify the psychological field.",
+      "detailed_explanation": "Ghatotkacha's presence and rakshasa warfare intensify the psychological field. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_006",
+      "title": "Bhima continues to threaten or kill sons of Dhritarashtra.",
+      "stage": "main_battle",
+      "summary": "Bhima continues to threaten or kill sons of Dhritarashtra.",
+      "detailed_explanation": "Bhima continues to threaten or kill sons of Dhritarashtra. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_007",
+      "title": "Duryodhana is angered by the continued loss of brothers and troops.",
+      "stage": "main_battle",
+      "summary": "Duryodhana is angered by the continued loss of brothers and troops.",
+      "detailed_explanation": "Duryodhana is angered by the continued loss of brothers and troops. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_008",
+      "title": "Arjuna is forced to fight across many sectors and cannot focus only on...",
+      "stage": "afternoon",
+      "summary": "Arjuna is forced to fight across many sectors and cannot focus only on one grief.",
+      "detailed_explanation": "Arjuna is forced to fight across many sectors and cannot focus only on one grief. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_009",
+      "title": "The Pandava camp absorbs the emotional cost of Iravan's fall.",
+      "stage": "afternoon",
+      "summary": "The Pandava camp absorbs the emotional cost of Iravan's fall.",
+      "detailed_explanation": "The Pandava camp absorbs the emotional cost of Iravan's fall. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    },
+    {
+      "id": "day08_event_010",
+      "title": "The Kauravas remain advantaged under Bhishma but increasingly pay for e...",
+      "stage": "sunset",
+      "summary": "The Kauravas remain advantaged under Bhishma but increasingly pay for every advance.",
+      "detailed_explanation": "The Kauravas remain advantaged under Bhishma but increasingly pay for every advance. This event matters because it changes morale, positioning, obligation, or the moral texture of the day's fighting. In retrieval, keep it linked to Day 8, the commander bhishma, and the larger phase of the war rather than treating it as an isolated anecdote.",
+      "source_status": "Expanded synthesis from Critical Edition aligned narrative, public-domain Ganguli sequence, and traditional day-by-day summaries; exact verse references should be added during scholarly review.",
+      "retrieval_tags": [
+        "day_08",
+        "bhishma",
+        "kurukshetra_war"
+      ]
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "generated_by": "tools/expand_knowledge_base.js",
+    "rag_priority": "high",
+    "review_status": "needs_exact_critical_edition_verse_mapping"
+  },
+  "source_note": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. When this file uses public-domain summaries, K. M. Ganguli's English translation, traditional retellings, Purana-linked materials, or later regional traditions, the source status is named so retrieval can preserve uncertainty.",
+  "retrieval_chunks": [
+    {
+      "id": "day08_retrieval_chunk_001",
+      "topic": "battlefield atmosphere",
+      "title": "Day 8 retrieval note - battlefield atmosphere",
+      "content": "For Day 8, battlefield atmosphere should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "battlefield_atmosphere",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_002",
+      "topic": "formation logic",
+      "title": "Day 8 retrieval note - formation logic",
+      "content": "For Day 8, formation logic should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "formation_logic",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_003",
+      "topic": "commander intention",
+      "title": "Day 8 retrieval note - commander intention",
+      "content": "For Day 8, commander intention should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "commander_intention",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_004",
+      "topic": "Pandava response",
+      "title": "Day 8 retrieval note - Pandava response",
+      "content": "For Day 8, Pandava response should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_andava_response",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_005",
+      "topic": "Kaurava pressure",
+      "title": "Day 8 retrieval note - Kaurava pressure",
+      "content": "For Day 8, Kaurava pressure should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_aurava_pressure",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_006",
+      "topic": "Krishna's strategic presence",
+      "title": "Day 8 retrieval note - Krishna's strategic presence",
+      "content": "For Day 8, Krishna's strategic presence should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_rishna_s_strategic_presence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_007",
+      "topic": "Arjuna's role",
+      "title": "Day 8 retrieval note - Arjuna's role",
+      "content": "For Day 8, Arjuna's role should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_rjuna_s_role",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_008",
+      "topic": "Bhima's role",
+      "title": "Day 8 retrieval note - Bhima's role",
+      "content": "For Day 8, Bhima's role should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_hima_s_role",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_009",
+      "topic": "Yudhishthira's risk",
+      "title": "Day 8 retrieval note - Yudhishthira's risk",
+      "content": "For Day 8, Yudhishthira's risk should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_udhishthira_s_risk",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_010",
+      "topic": "Dhrishtadyumna's command",
+      "title": "Day 8 retrieval note - Dhrishtadyumna's command",
+      "content": "For Day 8, Dhrishtadyumna's command should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_hrishtadyumna_s_command",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_011",
+      "topic": "Drona's influence",
+      "title": "Day 8 retrieval note - Drona's influence",
+      "content": "For Day 8, Drona's influence should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_rona_s_influence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_012",
+      "topic": "Bhishma phase memory",
+      "title": "Day 8 retrieval note - Bhishma phase memory",
+      "content": "For Day 8, Bhishma phase memory should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_hishma_phase_memory",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_013",
+      "topic": "Karna phase memory",
+      "title": "Day 8 retrieval note - Karna phase memory",
+      "content": "For Day 8, Karna phase memory should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_arna_phase_memory",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_014",
+      "topic": "moral ambiguity",
+      "title": "Day 8 retrieval note - moral ambiguity",
+      "content": "For Day 8, moral ambiguity should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "moral_ambiguity",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_015",
+      "topic": "dharma-yuddha rules",
+      "title": "Day 8 retrieval note - dharma-yuddha rules",
+      "content": "For Day 8, dharma-yuddha rules should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "dharma_yuddha_rules",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_016",
+      "topic": "casualty pattern",
+      "title": "Day 8 retrieval note - casualty pattern",
+      "content": "For Day 8, casualty pattern should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "casualty_pattern",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_017",
+      "topic": "ordinary soldiers",
+      "title": "Day 8 retrieval note - ordinary soldiers",
+      "content": "For Day 8, ordinary soldiers should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "ordinary_soldiers",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_018",
+      "topic": "chariot warfare",
+      "title": "Day 8 retrieval note - chariot warfare",
+      "content": "For Day 8, chariot warfare should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "chariot_warfare",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_019",
+      "topic": "elephant warfare",
+      "title": "Day 8 retrieval note - elephant warfare",
+      "content": "For Day 8, elephant warfare should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "elephant_warfare",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_020",
+      "topic": "cavalry movement",
+      "title": "Day 8 retrieval note - cavalry movement",
+      "content": "For Day 8, cavalry movement should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "cavalry_movement",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_021",
+      "topic": "archery exchanges",
+      "title": "Day 8 retrieval note - archery exchanges",
+      "content": "For Day 8, archery exchanges should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "archery_exchanges",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_022",
+      "topic": "vow fulfillment",
+      "title": "Day 8 retrieval note - vow fulfillment",
+      "content": "For Day 8, vow fulfillment should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "vow_fulfillment",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_023",
+      "topic": "family grief",
+      "title": "Day 8 retrieval note - family grief",
+      "content": "For Day 8, family grief should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "family_grief",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_024",
+      "topic": "allied kingdoms",
+      "title": "Day 8 retrieval note - allied kingdoms",
+      "content": "For Day 8, allied kingdoms should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "allied_kingdoms",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_025",
+      "topic": "source caution",
+      "title": "Day 8 retrieval note - source caution",
+      "content": "For Day 8, source caution should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "source_caution",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_026",
+      "topic": "regional retelling caution",
+      "title": "Day 8 retrieval note - regional retelling caution",
+      "content": "For Day 8, regional retelling caution should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "regional_retelling_caution",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_027",
+      "topic": "Critical Edition verification",
+      "title": "Day 8 retrieval note - Critical Edition verification",
+      "content": "For Day 8, Critical Edition verification should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_ritical_dition_verification",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_028",
+      "topic": "RAG retrieval guidance",
+      "title": "Day 8 retrieval note - RAG retrieval guidance",
+      "content": "For Day 8, RAG retrieval guidance should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_retrieval_guidance",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_029",
+      "topic": "common misconception",
+      "title": "Day 8 retrieval note - common misconception",
+      "content": "For Day 8, common misconception should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "common_misconception",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_030",
+      "topic": "moral lesson",
+      "title": "Day 8 retrieval note - moral lesson",
+      "content": "For Day 8, moral lesson should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "moral_lesson",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_031",
+      "topic": "strategic consequence",
+      "title": "Day 8 retrieval note - strategic consequence",
+      "content": "For Day 8, strategic consequence should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "strategic_consequence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_032",
+      "topic": "sunrise-to-sunset chronology",
+      "title": "Day 8 retrieval note - sunrise-to-sunset chronology",
+      "content": "For Day 8, sunrise-to-sunset chronology should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "sunrise_to_sunset_chronology",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_033",
+      "topic": "after-war consequence",
+      "title": "Day 8 retrieval note - after-war consequence",
+      "content": "For Day 8, after-war consequence should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "after_war_consequence",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_034",
+      "topic": "hidden gem",
+      "title": "Day 8 retrieval note - hidden gem",
+      "content": "For Day 8, hidden gem should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "hidden_gem",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_035",
+      "topic": "conversation context",
+      "title": "Day 8 retrieval note - conversation context",
+      "content": "For Day 8, conversation context should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "conversation_context",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_036",
+      "topic": "weapon context",
+      "title": "Day 8 retrieval note - weapon context",
+      "content": "For Day 8, weapon context should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "weapon_context",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_037",
+      "topic": "astra restraint",
+      "title": "Day 8 retrieval note - astra restraint",
+      "content": "For Day 8, astra restraint should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "astra_restraint",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_038",
+      "topic": "psychological pressure",
+      "title": "Day 8 retrieval note - psychological pressure",
+      "content": "For Day 8, psychological pressure should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "psychological_pressure",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_039",
+      "topic": "Duryodhana's anxiety",
+      "title": "Day 8 retrieval note - Duryodhana's anxiety",
+      "content": "For Day 8, Duryodhana's anxiety should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_uryodhana_s_anxiety",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_040",
+      "topic": "Sanjaya's narration",
+      "title": "Day 8 retrieval note - Sanjaya's narration",
+      "content": "For Day 8, Sanjaya's narration should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_anjaya_s_narration",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_041",
+      "topic": "Dhritarashtra's reception",
+      "title": "Day 8 retrieval note - Dhritarashtra's reception",
+      "content": "For Day 8, Dhritarashtra's reception should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_hritarashtra_s_reception",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_042",
+      "topic": "camp reaction",
+      "title": "Day 8 retrieval note - camp reaction",
+      "content": "For Day 8, camp reaction should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "camp_reaction",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_043",
+      "topic": "night boundary",
+      "title": "Day 8 retrieval note - night boundary",
+      "content": "For Day 8, night boundary should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "night_boundary",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_044",
+      "topic": "heroic code",
+      "title": "Day 8 retrieval note - heroic code",
+      "content": "For Day 8, heroic code should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "heroic_code",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_045",
+      "topic": "erosion of rules",
+      "title": "Day 8 retrieval note - erosion of rules",
+      "content": "For Day 8, erosion of rules should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "erosion_of_rules",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_046",
+      "topic": "Krishna as guide",
+      "title": "Day 8 retrieval note - Krishna as guide",
+      "content": "For Day 8, Krishna as guide should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "_rishna_as_guide",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_047",
+      "topic": "fate and agency",
+      "title": "Day 8 retrieval note - fate and agency",
+      "content": "For Day 8, fate and agency should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "fate_and_agency",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_048",
+      "topic": "teacher-student tension",
+      "title": "Day 8 retrieval note - teacher-student tension",
+      "content": "For Day 8, teacher-student tension should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "teacher_student_tension",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_049",
+      "topic": "kinship conflict",
+      "title": "Day 8 retrieval note - kinship conflict",
+      "content": "For Day 8, kinship conflict should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "kinship_conflict",
+        "rag_chunk"
+      ]
+    },
+    {
+      "id": "day08_retrieval_chunk_050",
+      "topic": "legacy",
+      "title": "Day 8 retrieval note - legacy",
+      "content": "For Day 8, legacy should be understood through the day's central arc: The eighth day is remembered in many traditions for the death of Iravan, Arjuna's son through the Naga princess Ulupi, at the hands of Alambusha. Bhima also continues killing Kaurava brothers in early-war accounts. Ghatotkacha's rakshasa power becomes more relevant as the war grows stranger and more terrible. The RAG system should answer with source-aware language, identify the Kaurava commander as bhishma, and distinguish Critical Edition baseline from later or regional elaboration where needed.",
+      "source_status": "Generated encyclopedic retrieval chunk requiring verse-level citation enrichment.",
+      "related_day": "day_08",
+      "related_characters": [
+        "krishna",
+        "arjuna",
+        "bhima",
+        "yudhishthira",
+        "bhishma"
+      ],
+      "retrieval_tags": [
+        "day_08",
+        "legacy",
+        "rag_chunk"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pandava_line",
+  "file_type": "genealogy",
+  "title": "Pandava Line",
+  "summary": "Seed genealogy file. Expand into parent-child edges, marriages, disputed traditions, and war survivors.",
+  "nodes": [],
+  "edges": [],
+  "references": {
+    "primary_text_policy": "Critical Edition preferred; preserve source labels for traditional, regional, Purana-linked, and later commentary material."
+  }
+}

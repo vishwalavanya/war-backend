@@ -1,0 +1,50 @@
+{
+  "id": "hidimba",
+  "file_type": "character",
+  "name": "Hidimba",
+  "birth": "To be expanded with source-specific detail.",
+  "parents": [],
+  "children": [],
+  "kingdom": null,
+  "relationships": [],
+  "teachers": [],
+  "students": [],
+  "friends": [],
+  "enemies": [],
+  "weapons": [],
+  "astras": [],
+  "skills": [],
+  "strengths": [],
+  "weaknesses": [],
+  "promises": [],
+  "vows": [],
+  "major_life_events": [],
+  "role_before_war": "To be expanded.",
+  "role_during_war": "To be expanded.",
+  "role_after_war": "To be expanded.",
+  "death": "To be expanded.",
+  "legacy": "To be expanded.",
+  "quotes": [],
+  "interesting_facts": [],
+  "hidden_gems": [],
+  "common_misconceptions": [],
+  "frequently_asked_questions": [],
+  "timeline": [],
+  "cross_references": [],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. Preserve labels for public-domain summaries, traditional retellings, Purana-linked materials, and regional traditions.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      }
+    ]
+  }
+}

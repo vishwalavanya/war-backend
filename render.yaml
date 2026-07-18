@@ -1,0 +1,15 @@
+﻿services:
+  - type: web
+    name: mahabharata-time-travel-backend
+    env: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NVIDIA_MODEL
+        value: nvidia/llama-3.3-nemotron-super-49b-v1.5
+      - key: NVIDIA_API_KEY
+        sync: false

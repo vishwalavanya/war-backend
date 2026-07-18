@@ -1,0 +1,36 @@
+{
+  "id": "anjalika",
+  "file_type": "weapon",
+  "name": "Anjalika Weapon",
+  "origin": "To be expanded with source-specific detail.",
+  "creator": "Tradition varies or is not specified.",
+  "owner": null,
+  "previous_owners": [],
+  "powers": [],
+  "limitations": [
+    "Do not infer use on a war day merely because a warrior possessed the weapon."
+  ],
+  "how_obtained": "To be expanded.",
+  "when_used": [],
+  "against_whom_used": [],
+  "consequences": [],
+  "related_stories": [],
+  "hidden_facts": [],
+  "frequently_asked_questions": [],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. Preserve labels for public-domain summaries, traditional retellings, Purana-linked materials, and regional traditions.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      }
+    ]
+  }
+}

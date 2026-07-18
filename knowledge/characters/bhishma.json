@@ -1,0 +1,75 @@
+{
+  "id": "bhishma",
+  "file_type": "character",
+  "name": "Bhishma",
+  "source_policy": "The knowledge base treats the Bhandarkar Oriental Research Institute Critical Edition as the preferred textual baseline whenever a detail can be verified against it. Where this seed data relies on the K. M. Ganguli English translation of the vulgate text or traditional retellings, that status is named explicitly so the RAG layer can avoid presenting later material as universally accepted.",
+  "birth": "Born Devavrata, son of Shantanu and Ganga; associated with the Vasus through previous-birth tradition.",
+  "parents": [
+    "shantanu",
+    "ganga"
+  ],
+  "children": [],
+  "kingdom": "kuru",
+  "relationships": [],
+  "teachers": [],
+  "students": [],
+  "friends": [],
+  "enemies": [],
+  "weapons": [
+    "great_bow"
+  ],
+  "astras": [],
+  "skills": [
+    "command",
+    "archery",
+    "statecraft",
+    "self-control"
+  ],
+  "strengths": [
+    "terrible vow",
+    "boon of choosing death",
+    "unmatched experience"
+  ],
+  "weaknesses": [
+    "loyalty to the Kuru throne binds him to a flawed cause"
+  ],
+  "promises": [],
+  "vows": [
+    "Lifelong celibacy and renunciation of the throne.",
+    "Will not fight Shikhandi."
+  ],
+  "major_life_events": [],
+  "role_before_war": "To be expanded.",
+  "role_during_war": "Commands the Kaurava army for the first ten days and falls on Day 10.",
+  "role_after_war": "To be expanded.",
+  "death": "Falls on a bed of arrows on Day 10 and dies later during Uttarayana after instructing Yudhishthira.",
+  "legacy": "To be expanded.",
+  "quotes": [],
+  "interesting_facts": [],
+  "hidden_gems": [],
+  "common_misconceptions": [],
+  "frequently_asked_questions": [],
+  "timeline": [],
+  "cross_references": [
+    "days/day01.json",
+    "days/day10.json",
+    "previous_births/bhishma_vasu.json"
+  ],
+  "references": {
+    "primary_text_policy": "The knowledge base treats the Bhandarkar Oriental Research Institute Critical Edition as the preferred textual baseline whenever a detail can be verified against it. Where this seed data relies on the K. M. Ganguli English translation of the vulgate text or traditional retellings, that status is named explicitly so the RAG layer can avoid presenting later material as universally accepted.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "use": "Preferred source for final verification of Sanskrit chapter and verse references."
+      },
+      {
+        "id": "km_ganguli_bhishma_parva",
+        "title": "Kisari Mohan Ganguli English translation, Bhishma Parva",
+        "url": "https://sacred-texts.com/hin/m06/index.htm",
+        "use": "Public-domain English reference used for sequence checking and broad battle narration."
+      }
+    ],
+    "caution": "This file is designed as an expandable RAG artifact. Entries marked traditional, regional, Purana, or later commentary should be retrieved with their source status and not flattened into the Critical Edition baseline."
+  }
+}

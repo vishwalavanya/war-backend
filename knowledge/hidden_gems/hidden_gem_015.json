@@ -1,0 +1,32 @@
+{
+  "id": "hidden_gem_015",
+  "file_type": "hidden_gem",
+  "title": "Ashvatthama's exile - battlefield ethics",
+  "summary": "Ashvatthama's exile viewed through battlefield ethics is a lesser-known retrieval topic connected to the Mahabharata's wider narrative, ethical debates, regional memory, or later interpretive tradition. This entry is source-labeled so the chatbot can answer with nuance rather than collapsing every version into one claim.",
+  "source_tradition": "Critical Edition or epic baseline likely; verify exact passage.",
+  "characters_involved": [],
+  "historical_context": "To be expanded with parva, adhyaya, and source-recension notes.",
+  "moral_significance": "Useful for Krishna-guided answers because it keeps ethical complexity, source status, and emotional consequence visible.",
+  "frequently_asked_questions": [
+    {
+      "question": "Can this be presented as Critical Edition fact?",
+      "answer": "Only after the source_status is upgraded with exact Critical Edition support. Until then, preserve the tradition label."
+    }
+  ],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. Preserve labels for public-domain summaries, traditional retellings, Purana-linked materials, and regional traditions.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      }
+    ]
+  }
+}

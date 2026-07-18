@@ -1,0 +1,25 @@
+{
+  "id": "dhrishtadyumna_fire_birth",
+  "file_type": "previous_birth",
+  "title": "Dhrishtadyumna's Sacrificial Birth",
+  "source_status": "Epic baseline",
+  "summary": "Born from Drupada's sacrifice with the destined purpose of killing Drona.",
+  "disputed_or_variant_details": "Preserve the source label. Do not merge later karmic traditions into the Critical Edition baseline unless verified.",
+  "related_characters": [],
+  "references": {
+    "primary_text_policy": "Use the Bhandarkar Oriental Research Institute Critical Edition as the preferred baseline for final verse-level validation. Preserve labels for public-domain summaries, traditional retellings, Purana-linked materials, and regional traditions.",
+    "primary_sources": [
+      {
+        "id": "bori_critical_edition",
+        "title": "The Mahabharata, Critical Edition, Bhandarkar Oriental Research Institute, Pune",
+        "source_role": "Preferred Sanskrit baseline for exact adhyaya and verse mapping."
+      },
+      {
+        "id": "km_ganguli_public_domain",
+        "title": "K. M. Ganguli English translation of the Mahabharata",
+        "url": "https://sacred-texts.com/hin/index.htm",
+        "source_role": "Public-domain English sequence reference."
+      }
+    ]
+  }
+}
