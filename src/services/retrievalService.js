@@ -58,6 +58,9 @@ class RetrievalService {
 
     const prioritized = [];
     const dayEntry = activeDay ? knowledgeStore.findDayEntry(activeDay) : null;
+    // Always include the active day file - this is the primary knowledge source.
+    // Without this, generic questions like "who is fighting today?" score 0 and
+    // return the fallback "I do not know" message even when the day is selected.
     if (dayEntry) prioritized.push(dayEntry);
 
     const searchFolders = activeDay ? folders.filter((folder) => folder !== "days") : folders;
@@ -72,6 +75,9 @@ class RetrievalService {
       ].filter(Boolean)
     });
 
+    // If score-based search found nothing but we have an active day, that day file
+    // is still valid context (covers all events of that day). Do NOT filter it out.
+    // The prioritized day entry is always kept regardless of search results.
     const firstPass = unique([...prioritized, ...searched].map((entry) => entry.relativePath))
       .map((relativePath) => [...prioritized, ...searched].find((entry) => entry.relativePath === relativePath))
       .filter(Boolean)
@@ -106,12 +112,16 @@ class RetrievalService {
       .slice(0, 8);
 
     const context = this.#buildContext(contextFiles, activeDay);
+    // hasContext is true if we have context files OR if the active day file was found.
+    // This prevents false "I do not know" fallbacks when the day is set but the
+    // query words (e.g. "today", "fighting", "who") score 0 in keyword search.
+    const hasContext = contextFiles.length > 0 || (activeDay && dayEntry != null);
     return {
       activeDay,
       folders,
       files: contextFiles.map(({ entry, score }) => ({ path: entry.relativePath, folder: entry.folder, id: entry.id, score })),
       context,
-      hasContext: contextFiles.length > 0
+      hasContext
     };
   }
 
